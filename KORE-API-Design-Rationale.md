@@ -1,5 +1,6 @@
 There were several, rather common tensions in the design of the KORE API.
-On the one hand
+On the one hand, we wanted it to be as faithful to the [[KORE language]] as possible, so that users of the KORE language, or tools developed on top of the KORE language, can easily adapt to using the KORE API instead, programmatically.
+On the other hand, for practical reasons we wanted it to provide as many services as possible to tool developers, in particular to our own team developing frontends and/or backends of K.
 
 **(R1)** 1-to-1 correspondence between the KORE language and the _main_ KORE API.  We say _main_ because, for practical reasons to better serve frontends and backends, the KORE API may also provide several other views (as ASTs with leaves and nodes with zero, one, two or more arguments, as binders vs. non-binders, etc.).  However, a user who knows the KORE language should be able to easily develop parsers or pretty-printers to/from the KORE API, without having to understand more than the main API.
 
