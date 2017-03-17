@@ -1,3 +1,5 @@
+**Under heavy construction, not ready to read**
+
 There were several tensions in the design of the KORE API.
 On the one hand, we want it to be as faithful to the [[KORE language]] as possible, so that users of the KORE language, or tools developed on top of the KORE language, can easily adapt to using the KORE API instead, programmatically.
 For example, if a static analysis tool decides to use K for symbolic execution or expression simplification, then it should be as easy for them to use the tool through the KORE API as it is to use, for example, an SMT solver through its API.
