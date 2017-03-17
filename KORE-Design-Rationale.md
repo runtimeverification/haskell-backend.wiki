@@ -1,4 +1,8 @@
-**(R1)** 1-to-1 correspondence between the KORE language and the KORE API.
+**(R1)** 1-to-1 correspondence between the KORE language and the _main_ KORE API.  We say _main_ because, for practical reasons to better serve frontends and backends, the KORE API may also provide several other views (as ASTs with leaves and nodes with zero, one, two or more arguments, as binders vs. non-binders, etc.).  However, a user who knows the KORE language should be able to easily develop parsers or pretty-printers to/from the KORE API, without having to understand more than the main API.
+
+As an analogy, think of an SMT solver that offers both a textual interface to define specifications, say the smtlib2 standard, and an API for it.  As a user of such an SMT solver, you expect the API to be in a 1-to-1 correspondence to the textual interface, so that you can easily switch from the textual interface that you used during experiments, to the API that you will ultimately use in you tool.  Moreover, you would expect to get all the benefits of a good implementation of the API, that is: to add more constraints on the fly to take advantage of the incremental solving capability of the SMT, without having to resend the entire specification each time (which can be huge); and to extract data from the solution returned by the SMT by need, using the API, instead of getting the entire solution in a huge object (recall SMT formulae may have hundreds of thousands of variables).
+
+How would you feel to have to be forced to first implement all sorts of auxiliary things ...
 
 **(R2)** KORE faithfully captures the _semantics_ of K.  That is, any variant of K (read _frontend_) is expected to desugar to KORE without any semantic (including modularity) loss.  The only acceptable loss is the concrete syntax convenience.
 
