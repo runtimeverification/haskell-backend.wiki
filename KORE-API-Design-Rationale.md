@@ -4,6 +4,7 @@ For example, if a static analysis tool decides to use K for symbolic execution o
 On the other hand, for practical reasons we want it to provide as many services as possible to tool developers, in particular to our own team developing frontends and/or backends of K.
 Finally, the latter should not come at the expense of the former.
 That is, it is expected that users who want to take advantage of the additional services or data-structures have to face the additional complexity that comes with these, but users who are not interested in the extra features should not have to pay any extra price as an artifact of the extra features.
+Below we describe the rules that governed the design of the KORE API.
 
 **(R1)** 1-to-1 correspondence between the KORE language and the _main_ KORE API.  We say _main_ because, for practical reasons to better serve frontends and backends, the KORE API may also provide several other views (as ASTs with leaves and nodes with zero, one, two or more arguments, as binders vs. non-binders, etc.).  However, a user who knows the KORE language should be able to easily develop parsers or pretty-printers to/from the KORE API, without having to understand more than the main API.
 
