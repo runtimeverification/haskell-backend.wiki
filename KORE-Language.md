@@ -15,8 +15,8 @@ Name = [A-Z][a-zA-Z@-]* | ` [^`]* `
 Pattern = Variable
     | Symbol(Pattern,*)  // Application
     | Symbol(String)     // DomainValue
-    | \true()
-    | \false()
+    | \top()
+    | \bottom()
     | \and(Pattern,Pattern)
     | \or(Pattern,Pattern)
     | \not(Pattern)
