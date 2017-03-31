@@ -7,10 +7,6 @@ Sentence = import ModuleName Attributes
     | rule Pattern Attributes
     | axiom Pattern Attributes
 Attributes = [ Pattern,* ]
-ModuleName = [A-Z][A-Z-]*
-Sort = Name
-Symbol = [a-z@#$%^_][a-zA-Z0-9.@#$%^_]* | ` [^`]* `
-Name = [A-Z][a-zA-Z@-]* | ` [^`]* `
 
 Pattern = Variable
     | Symbol(Pattern,*)  // Application
@@ -25,13 +21,13 @@ Pattern = Variable
     | \forall(Variable,Pattern)
     | \next(Pattern)
     | \rewrite(Pattern,Pattern)
-    | \equal(Pattern,Pattern)
+    | \equals(Pattern,Pattern)
 Variable = Name:Sort
+
+ModuleName = [A-Z][A-Z0-9-]*
+Sort = Name
+Name = Symbol
+Symbol = [a-zA-Z0-9.@#$%^_-]+ | ` [^`]* `
 ```
 
 In the above grammar, `X,*` means a (possibly empty) list of `X`s separated by comma(`,`).
-
-Alternatives:
-```
-Sort = Name = Symbol = [a-zA-Z0-9.@#$%^_-]+ | ` [^`]* `
-```
