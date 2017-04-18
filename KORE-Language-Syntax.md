@@ -8,9 +8,9 @@ Sentence = import ModuleName Attributes
     | axiom Pattern Attributes
 Attributes = [ Pattern,* ]
 
-Pattern = Variable
+Pattern = Name:Sort      // Variable
     | Symbol(Pattern,*)  // Application
-    | Symbol(String)     // DomainValue
+    | Symbol(Value)      // DomainValue
     | \top()
     | \bottom()
     | \and(Pattern,Pattern)
@@ -22,12 +22,17 @@ Pattern = Variable
     | \next(Pattern)
     | \rewrite(Pattern,Pattern)
     | \equals(Pattern,Pattern)
-Variable = Name:Sort
 
-ModuleName = [A-Z][A-Z0-9-]*
-Sort = Name
-Name = Symbol
-Symbol = [a-zA-Z0-9.@#$%^_-]+ | ` [^`]* `
+ModuleName = RegEx1
+Sort = RegEx2
+Name = RegEx2
+Symbol = RegEx2
+Value = RegEx3
+
+RegEx1 == [A-Z][A-Z0-9-]*
+RegEx2 == [a-zA-Z0-9.@#$%^_-]+ | ` [^`]* `
+RegEx3 == .*
 ```
 
 In the above grammar, `X,*` means a (possibly empty) list of `X`s separated by comma(`,`).
+Also, `.*` means any string.
