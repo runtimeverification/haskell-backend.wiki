@@ -1,4 +1,4 @@
-**Under heavy construction.  Do not read yet. **
+** Under heavy construction.  Do not read yet. **
 
 **(Rule 1)** There is a _main_ and an _extended_ KORE interface.  The main KORE interface changes only when the KORE language itself changes.  The extended KORE interface can change occasionally, to provide useful utilities to front/back-ends.
 
