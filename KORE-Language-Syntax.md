@@ -8,7 +8,7 @@ Sentence = import ModuleName Attributes
     | axiom Pattern Attributes
 Attributes = [ Pattern,* ]
 
-Pattern = Name:Sort      // Variable
+Pattern = Variable
     | Symbol(Pattern,*)  // Application
     | Symbol(Value)      // DomainValue
     | \top()
@@ -22,6 +22,7 @@ Pattern = Name:Sort      // Variable
     | \next(Pattern)
     | \rewrite(Pattern,Pattern)
     | \equals(Pattern,Pattern)
+Variable = Name:Sort
 
 ModuleName = RegEx1
 Sort = RegEx2
