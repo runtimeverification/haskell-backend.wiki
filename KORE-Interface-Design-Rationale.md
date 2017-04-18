@@ -1,12 +1,30 @@
-**Under heavy construction, not ready to read**
+**Under heavy construction.  Do not read yet. **
 
-There were several tensions in the design of the KORE API.
+**(Rule 1)** There is a _main_ and an _extended_ KORE interface.  The main KORE interface changes only when the KORE language itself changes.  The extended KORE interface can change occasionally, to provide useful utilities to front/back-ends.
+
+**(Rule 2)** There is a _bijective_ correspondence between the [[KORE language syntax]] and the _main_ KORE interface.  It should be trivial to translate between a textual KORE definition and its corresponding KORE interface variant.
+
+**(Rule 3)** Clients of the main (but not the extended) KORE interface will never be affected by _any_ changes to the extended KORE interface.  In particular, the main KORE interface will not even be aware of names occurring in the extended KORE interface.
+
+**(Rule 4)** The main KORE interface is split into _extractors_ and _builders_.  The builders
+
+**(R2)** KORE faithfully captures the _semantics_ of K.
+
+**(R3)** KORE API should be minimal.
+
+== Long Version ==
+
+The KORE interface establishes a small set of requirements that any implementation of K must provide.
+There were several tensions in the design of the KORE interface.
+
 On the one hand, we want it to be as faithful to the [[KORE language syntax]] as possible, so that users of the KORE language, or tools developed on top of the KORE language, can easily adapt to using the KORE API instead, programmatically.
 For example, if a static analysis tool decides to use K for symbolic execution or expression simplification, then it should be as easy for them to use the tool through the KORE API as it is to use, for example, an SMT solver through its API.
 On the other hand, for practical reasons we want it to provide as many services as possible to tool developers, in particular to our own team developing frontends and/or backends of K.
 Finally, the latter should not come at the expense of the former.
 That is, it is expected that users who want to take advantage of the additional services or data-structures have to face the additional complexity that comes with these, but users who are not interested in the extra features should not have to pay any extra price as an artifact of the extra features.
 Below we describe the rules that governed the design of the KORE API.
+
+  The main interface will only change if the [[KORE language syntax]] itself changes, which is expected to happen very rarely.
 
 **(R1)** 1-to-1 correspondence between the KORE language and the _main_ KORE API.  We say _main_ because, for practical reasons to better serve frontends and backends, the KORE API may also provide several other views (as ASTs with leaves and nodes with zero, one, two or more arguments, as binders vs. non-binders, etc.).  However, a user who knows the KORE language should be able to easily develop parsers or pretty-printers to/from the KORE API, without having to understand more than the main API.
 
