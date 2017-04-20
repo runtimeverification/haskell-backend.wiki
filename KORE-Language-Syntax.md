@@ -43,7 +43,7 @@ Not         = \not(Pattern)
 Implies     = \implies(Pattern, Pattern)
 Exists      = \exists(Variable, Pattern)
 ForAll      = \forall(Variable, Pattern)
-Next        = \next(pattern)
+Next        = \next(Pattern)
 Rewrite     = \rewrite(Pattern, Pattern)
 Equals      = \equals(Pattern, Pattern)
 
