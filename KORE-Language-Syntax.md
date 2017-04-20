@@ -19,7 +19,7 @@ Pattern =  Variable
          | \and(Pattern, Pattern)
          | \or(Pattern, Pattern)
          | \not(Pattern)
-         | \implies(Pattern)
+         | \implies(Pattern, Pattern)
          | \exists(Variable, Pattern)
          | \forall(Variable, Pattern)
          | \next(Pattern)
