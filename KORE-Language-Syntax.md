@@ -1,3 +1,12 @@
+K is a moving target, being continuously extended or improved.
+KORE is the fragment of K which is rich enough to allow translations from K or extensions of it without any semantic loss.
+Below is the *official* syntax of KORE.
+Each K tool is expected to support this syntax.
+If you are a user of K and find any deviation from the syntax below in any tool, no matter how minor, please let us know immediately.
+If you are a K tool developer and decided to deviate from the syntax below in your tool, then you should make sure that you explicitly mention the variant of K for which you developed your tool, because it is certainly not compliant to the official K framework.
+
+== Syntax ==
+
 ```
 Definition = Attributes Module*
 
@@ -41,3 +50,63 @@ RegEx3 == .*
 
 In the above grammar, `X,*` means a (possibly empty) list of `X`s separated by comma(`,`).
 Also, `.*` means any string.
+
+== Corresponding Scala Translation ==
+
+We followed the following rules to translate the KORE syntax to Scala:
+
+1) Each production `N = prod(N1,...,Nk)` yields an extractor trait extending the result sort and a companion object for matching purposes:
+```
+trait Prod extends N {
+  val n1 : N1
+  ...
+  val nk : Nk
+}
+object Prod {
+    def unapply(arg: Prod): Option[(N1,...,Nk)] = Some(arg.n1, ..., arg.nk)
+}
+```
+as well as a builder:
+```
+  def Prod(n1: N1, ..., nk: Nk): N
+```
+
+2) Each subsort production `N = M` yields a trait extension relation:
+```
+trait M extends N
+```
+
+With these, 
+```
+Pattern = \and(Pattern,Pattern)
+```
+yields:
+```
+  trait And extends Pattern {
+    val p: Pattern
+    val q: Pattern
+  }
+  object And {
+    def unapply(arg: And): Option[(Pattern, Pattern)] = Some(arg.p, arg.q)
+  }
+...
+def And(p: Pattern, q: Pattern): Pattern
+```
+Similarly, 
+```
+  Pattern = Variable
+  Variable = Name:Sort
+```
+yields:
+```
+  trait Variable extends Pattern
+  trait SortedVariable extends Variable {
+    val name: Name
+    val sort: Sort
+  }
+  object SortedVariable {
+    def unapply(arg: Variable): Option[(Name, Sort)] = Some(arg.name, arg.sort)
+  }
+...
+def SortedVariable(name: Name, sort: Sort): Variable  // Variable, not Pattern!
+```
