@@ -53,7 +53,7 @@ Also, `[.]*` means any string.
 
 ### Corresponding Scala Translation
 
-We followed the following rules to translate the KORE syntax to Scala:
+We followed the following rules to translate the KORE syntax to Scala (ADD LINK TO CODE):
 
 1) Each production `N = prod(N1,...,Nk)` yields an extractor trait extending the result sort and a companion object for matching purposes:
 ```
