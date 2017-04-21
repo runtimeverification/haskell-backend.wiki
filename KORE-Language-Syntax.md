@@ -5,7 +5,7 @@ Each K tool is expected to support this syntax.
 If you are a user of K and find any deviation from the syntax below in any tool, no matter how minor, please let us know immediately.
 If you are a K tool developer and decided to deviate from the syntax below in your tool, then you should make sure that you explicitly mention the variant of K for which you developed your tool, because it is certainly not compliant to the official K framework.
 
-# Syntax
+### Grammar
 
 ```
 Definition = Attributes Module*
@@ -51,7 +51,7 @@ RegEx3 == .*
 In the above grammar, `X,*` means a (possibly empty) list of `X`s separated by comma(`,`).
 Also, `.*` means any string.
 
-# Corresponding Scala Translation
+### Corresponding Scala Translation
 
 We followed the following rules to translate the KORE syntax to Scala:
 
