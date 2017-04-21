@@ -45,11 +45,11 @@ Value      = RegEx3
 
 RegEx1 == [A-Z][A-Z0-9-]*
 RegEx2 == [a-zA-Z0-9.@#$%^_-]+ | ` [^`]* `
-RegEx3 == .*
+RegEx3 == [.]*
 ```
 
 In the above grammar, `X,*` means a (possibly empty) list of `X`s separated by comma(`,`).
-Also, `.*` means any string.
+Also, `[.]*` means any string.
 
 ### Corresponding Scala Translation
 
