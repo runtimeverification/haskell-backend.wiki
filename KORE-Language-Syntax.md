@@ -1,5 +1,6 @@
 K is a moving target, being continuously extended or improved.
 KORE is the stable fragment of K which is rich enough to allow translations from K or extensions of K without any semantic loss.
+From a mathematical viewpoint, KORE is K: that is, we are only concerned with giving semantics to KORE, because the semantics of K can be obtained at no loss by translation to KORE.
 Below is the *official* syntax of KORE.
 Each K tool is expected to support this syntax.
 If you are a user of K and find any deviation from the syntax below in any tool, no matter how minor, please let us know immediately.
