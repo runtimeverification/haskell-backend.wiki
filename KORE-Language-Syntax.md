@@ -1,4 +1,4 @@
-K is a moving target, being continuously extended or improved.
+K is a moving target, being continuously extended and improved.
 KORE is the stable fragment of K which is rich enough to allow translations from K or from extensions of K to KORE without any semantic loss.
 From a mathematical viewpoint, KORE is K: that is, we are only concerned with giving semantics to KORE, because the semantics of K can be obtained at no loss by translation to KORE.
 Below is the *official* syntax of KORE.
@@ -9,20 +9,20 @@ If you are a K tool developer and decided to deviate from the syntax below in yo
 ### Grammar
 
 ```
-Definition = Attributes Module*
+Definition = Attributes Set{Module}
 
-Module = module ModuleName Sentence* endmodule Attributes
+Module = module ModuleName Set{Sentence} endmodule Attributes
 
 Sentence =  import ModuleName Attributes
           | syntax Sort Attributes                           //SortDeclaration
-          | syntax Sort ::= Symbol(Sort,*) Attributes        //SymbolDeclaration
+          | syntax Sort ::= Symbol(List{Sort}) Attributes    //SymbolDeclaration
           | rule Pattern Attributes
           | axiom Pattern Attributes
 
-Attributes = [ Pattern,* ]
+Attributes = [ List{Pattern} ]
 
 Pattern =  Variable
-         | Symbol(Pattern,*)                                 //Application
+         | Symbol(List{Pattern})                             //Application
          | Symbol(Value)                                     //DomainValue
          | \top()
          | \bottom()
@@ -49,7 +49,7 @@ RegEx2 == [a-zA-Z0-9.@#$%^_-]+ | ` [^`]* `
 RegEx3 == [.]*
 ```
 
-In the above grammar, `X,*` means a (possibly empty) list of `X`s separated by comma(`,`).
+In the above grammar, `Set{X}` means a possibly empty space-separated set of `X` words, and `List{X}` means a possibly empty comma-separated list of `X` words.
 Also, `[.]*` means any string.
 
 ### Corresponding Scala Translation
