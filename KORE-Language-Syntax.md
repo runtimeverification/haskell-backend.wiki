@@ -49,7 +49,7 @@ RegEx2 == [a-zA-Z0-9.@#$%^_-]+ | ` [^`]* `
 RegEx3 == [.]*
 ```
 
-In the above grammar, `Set{X}` means a possibly empty space-separated set of `X` words, and `List{X}` means a possibly empty comma-separated list of `X` words.
+In the above grammar, `Set{X}` is a special non-terminal corresponding to possibly empty space-separated sets of `X` words, and `List{X}` is a special non-terminal corresponding to possibly empty comma-separated lists of `X` words.
 Also, `[.]*` means any string.
 
 ### Corresponding Scala Translation
@@ -77,6 +77,8 @@ as well as a builder:
 trait M extends N
 ```
 
+3) `List{X}` translates to `Seq[X]` and `Set{X}` to `Set[X]`.
+
 With these, 
 ```
 Pattern = \and(Pattern,Pattern)
@@ -84,11 +86,11 @@ Pattern = \and(Pattern,Pattern)
 yields:
 ```
   trait And extends Pattern {
-    val p: Pattern
-    val q: Pattern
+    val _1: Pattern
+    val _2: Pattern
   }
   object And {
-    def unapply(arg: And): Option[(Pattern, Pattern)] = Some(arg.p, arg.q)
+    def unapply(arg: And): Option[(Pattern, Pattern)] = Some(arg._1, arg._2)
   }
 ...
 def And(p: Pattern, q: Pattern): Pattern
