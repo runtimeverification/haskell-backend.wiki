@@ -4,12 +4,12 @@ From a mathematical viewpoint, KORE is K: that is, we are only concerned with gi
 Below is the *official* syntax of KORE.
 Each K tool is expected to support this syntax.
 If you are a user of K and find any deviation from the syntax below in any tool, no matter how minor, please let us know immediately.
-If you are a K tool developer and decided to deviate from the syntax below in your tool, then you should make sure that you explicitly mention the variant of K for which you developed your tool, because it is certainly not compliant to the official K framework.
+If you are a K tool developer and decided to deviate from the syntax below in your tool, then you should make sure that you explicitly mention the variant of K for which you developed your tool, because it is certainly not compliant with the official K framework.
 
 ### Grammar
 
 ```
-Definition = Attributes Set{Module}                          //Set{X} and List{X} are described below
+Definition = Attributes Set{Module}     //Set{X} and List{X} are described below
 
 Module = module ModuleName Set{Sentence} endmodule Attributes
 
