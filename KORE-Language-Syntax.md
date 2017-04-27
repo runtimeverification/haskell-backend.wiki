@@ -9,7 +9,7 @@ If you are a K tool developer and decided to deviate from the syntax below in yo
 ### Grammar
 
 ```
-Definition = Attributes Set{Module}
+Definition = Attributes Set{Module}                          //Set{X} and List{X} are described below
 
 Module = module ModuleName Set{Sentence} endmodule Attributes
 
@@ -49,7 +49,9 @@ RegEx2 == [a-zA-Z0-9.@#$%^_-]+ | ` [^`]* `
 RegEx3 == [.]*
 ```
 
-In the above grammar, `Set{X}` is a special non-terminal corresponding to possibly empty space-separated sets of `X` words, and `List{X}` is a special non-terminal corresponding to possibly empty comma-separated lists of `X` words.
+In the grammar above, `List{X}` is a special non-terminal corresponding to possibly empty comma-separated lists of `X` words (trivial to define in any syntax formalism).
+`Set{X}`, on the other hand, is a special non-terminal corresponding to possibly empty space-separated sets of `X` words.
+Syntactically, there is no difference between the two (except for the separator).
 Also, `[.]*` means any string.
 
 ### Corresponding Scala Translation
