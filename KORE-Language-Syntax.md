@@ -51,7 +51,7 @@ RegEx3 == [.]*
 
 In the grammar above, `List{X}` is a special non-terminal corresponding to possibly empty comma-separated lists of `X` words (trivial to define in any syntax formalism).
 `Set{X}`, on the other hand, is a special non-terminal corresponding to possibly empty space-separated sets of `X` words.
-Syntactically, there is no difference between the two (except for the separator).
+Syntactically, there is no difference between the two (except for the separator), but KORE tools may choose to implement them differently.
 Also, `[.]*` means any string.
 
 ### Corresponding Scala Translation
@@ -79,13 +79,19 @@ as well as a builder:
 trait M extends N
 ```
 
-3) `List{X}` translates to `Seq[X]` and `Set{X}` to `Set[X]`.
+3) Both `List{X}` and `Set{X}` translate to `Seq[X]`.
+An alternative could be to translate `Set{X}` to `Set[X]`.
+However, in the end it has been decided to not do so, for two reasons.
+First, there are tools for K that are expected to work with any implementation of KORE using exclusively the KORE interface and not relying on any additional API provided by any specific implementation, at the same time also expected to maintain the order of modules or sentences in modules: Latex/PDF/HTML poster generators, IDE plugins for KORE, KORE transformation/refactoring tools, etc.
+So `Set[X]` would need to be extended with an order anyway (e.g., like `SortedSet[X]` does), which would just impose more requirements on implementations.
+Second, a more substantial consistency checker needs to be implemented anyway for KORE definitions, ensuring that different modules have different names, all imported modules are declared, symbols defined in a module have different names from those imported with other modules, etc.
+So `Set[X]` instead of `Seq[X]` does not make a big difference in terms of enforcing definition consistency anyway.
 
-With these, 
+With the above, the grammar production
 ```
 Pattern = \and(Pattern,Pattern)
 ```
-yields:
+yields the Scala code:
 ```
   trait And extends Pattern {
     val _1: Pattern
@@ -114,4 +120,22 @@ yields:
   }
 ...
 def SortedVariable(name: Name, sort: Sort): Variable  // Variable, not Pattern!
+```
+Finally,
+```
+Module = module ModuleName Set{Sentence} endmodule Attributes
+```
+yields:
+```
+trait Module {
+  def name: ModuleName
+  def sentences: Seq[Sentence]
+  def att: Attributes
+}
+object Module {
+  def unapply(arg: Module): Option[(ModuleName, Seq[Sentence], Attributes)]
+    = Some(arg.name, arg.sentences, arg.att)
+}
+...
+def Module(name: ModuleName, sentences: Seq[Sentence], att: Attributes): Module
 ```
