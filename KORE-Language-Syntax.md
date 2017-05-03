@@ -46,7 +46,7 @@ Value      = RegEx3
 
 RegEx1 == [A-Z][A-Z0-9-]*
 RegEx2 == [a-zA-Z0-9.@#$%^_-]+ | ` [^`]* `
-RegEx3 == [.]*
+RegEx3 == <Strings>   // Java-style string literals, enclosed in quotes
 ```
 
 In the grammar above, `List{X}` is a special non-terminal corresponding to possibly empty comma-separated lists of `X` words (trivial to define in any syntax formalism).
