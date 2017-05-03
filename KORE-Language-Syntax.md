@@ -52,7 +52,7 @@ RegEx3 == <Strings>   // Java-style string literals, enclosed in quotes
 In the grammar above, `List{X}` is a special non-terminal corresponding to possibly empty comma-separated lists of `X` words (trivial to define in any syntax formalism).
 `Set{X}`, on the other hand, is a special non-terminal corresponding to possibly empty space-separated sets of `X` words.
 Syntactically, there is no difference between the two (except for the separator), but KORE tools may choose to implement them differently.
-Also, `[.]*` means any string.
+
 
 ### Corresponding Scala Translation
 
