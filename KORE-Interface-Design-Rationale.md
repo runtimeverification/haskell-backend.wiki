@@ -2,7 +2,7 @@
 
 **(Rule 1)** There is a _main_ and an _extended_ KORE interface.  The main KORE interface changes only when the KORE language itself changes.  The extended KORE interface can change occasionally, to provide useful utilities to front/back-ends.
 
-**(Rule 2)** There is a _bijective_ correspondence between the [[KORE language syntax]] and the [_main_ KORE interface https://github.com/kframework/kore/blob/master/src/main/scala/org/kframework/kore/Interface.scala].  It should be trivial to translate between a textual KORE definition and its corresponding KORE interface variant.
+**(Rule 2)** There is a _bijective_ correspondence between the [[KORE language syntax]] and the [https://github.com/kframework/kore/blob/master/src/main/scala/org/kframework/kore/Interface.scala _main_ KORE interface].  It should be trivial to translate between a textual KORE definition and its corresponding KORE interface variant.
 
 **(Rule 3)** Clients of the main (but not the extended) KORE interface will never be affected by _any_ changes to the extended KORE interface.  In particular, the main KORE interface will not even be aware of names occurring in the extended KORE interface.
 
