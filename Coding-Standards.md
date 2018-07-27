@@ -44,9 +44,6 @@ For example, `Monoid` generally admits sum and product instances.
 
 ## Code style
 
-Use [hindent][hindent] to indent and format code with the settings provided by this project.
-Most editors can be configured to run hindent automatically.
-
 ### Names
 
 Names must use CamelCase;
@@ -199,13 +196,13 @@ The following language extensions are enabled project-wide by default:
 - GADTs
 - GeneralizedNewtypeDeriving
 - InstanceSigs
+- KindSignatures
 - LambdaCase
 - MonoLocalBinds
 - MultiParamTypeClasses
 - NamedFieldPuns
 - OverloadedStrings
 - PatternSynonyms
-- PolyKinds
 - RankNTypes
 - RecordWildCards
 - ScopedTypeVariables
@@ -218,6 +215,7 @@ The following language extensions are enabled project-wide by default:
 
 The following language extensions may be enabled on a per-module basis:
 
+- PolyKinds
 - TemplateHaskell
 
 The following language extensions are permitted, but discouraged:
