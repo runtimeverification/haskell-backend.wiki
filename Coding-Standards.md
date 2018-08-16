@@ -1,7 +1,10 @@
-## Build options
+## Tools
 
-The project is built with [Stack][stack].
-The build must succeed with the `--pedantic` option, i.e. the project should build with the `-Wall -Werror` GHC options.
+Kore is built with [Stack][stack] using packages from LTS Haskell.
+
+For help **getting started** with Haskell, see the [Haskell Language][haskell-lang] website.
+
+To find **documentation and packages**, see the [Stackage][stackage] website.
 
 ## Code style
 
@@ -748,6 +751,8 @@ The following language extensions may be enabled on a per-module basis:
 ## Pull requests
 
 The history of a pull request should tell a reasonable story, rather than recording an exact history.
+At the tip of the pull request, the build must succeed with the `--pedantic` Stack option,
+i.e. with the `-Wall -Werror` GHC options.
 All tests must pass at the tip of the pull request.
 
 If a pull request introduces a bug that is later fixed in the same pull request,
@@ -765,6 +770,7 @@ The reviewer will use the review checklist in the pull request template to evalu
 [DuplicateRecordFields]: https://downloads.haskell.org/~ghc/latest/docs/html/users_guide/glasgow_exts.html#duplicate-record-fields
 [NamedFieldPuns]: https://downloads.haskell.org/~ghc/latest/docs/html/users_guide/glasgow_exts.html#extension-NamedFieldPuns
 
-[hindent]: https://github.com/commercialhaskell/hindent
+[haskell-lang]: https://www.haskell-lang.org
 [semantics]: https://github.com/kframework/kore/blob/master/docs/semantics-of-k.pdf
 [stack]: https://docs.haskellstack.org
+[stackage]: https://www.stackage.org
