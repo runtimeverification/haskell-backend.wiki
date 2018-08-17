@@ -530,6 +530,8 @@ f nc = (networkConfigDelay nc)  -- allowed, but deprecated
 New features should include appropriate test coverage.
 Significant changes to existing features should maintain or improve test coverage.
 
+User-facing messages should have a test case.
+
 ## Documentation
 
 ### Semantics
