@@ -505,7 +505,6 @@ data NetworkConfig = NetworkConfig
     }
 
 f nc = delay nc -- not allowed
-f NetworkConfig {..} = delay  -- RecordWildCards: discouraged
 f NetworkConfig { delay } = delay  -- NamedFieldPuns: better
 
 -- verbose, but also good
@@ -735,7 +734,6 @@ The following language extensions are enabled project-wide by default:
 - `OverloadedStrings`
 - `PatternSynonyms`
 - `RankNTypes`
-- `RecordWildCards`
 - `ScopedTypeVariables`
 - `StandaloneDeriving`
 - `TypeApplications`
