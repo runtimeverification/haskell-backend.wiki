@@ -16,7 +16,9 @@ Generally, err by making the code more readable rather than shorter/easier to wr
 
 #### Line Length
 
-Maximum line length is 80 characters. While going over that makes sense sometimes (e.g. long import statements, long URLs in comments) and is not strictly forbidden, it it strongly discouraged.
+The maximum line length is 100 columns, with lines exceeding 80 columns discouraged.
+In very rare cases exceeding 100 columns makes sense (e.g. long URLs in comments) so it is not strictly forbidden,
+but it it strongly discouraged.
 
 *Rationale*: We need a line limit because there are no reasonable ways to work with code written on very long lines. Also, in many cases, developers have their own setup that tries to optimize the available space (e.g. editors side-by-side) and it would be bad to ask developers to change their setup to work with each other’s code, and working with the lowest common denominator is also bad. It is less important if the line length is 80 characters or 100, it should probably be based on how many lines would actually reach 100 characters while still being readable, and on how important it is for developer setups, but we don’t have that data. We should pick a value and stick with it.
 
