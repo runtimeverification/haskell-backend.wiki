@@ -190,7 +190,7 @@ do {
 
 ##### Half-indentation
 
-*Rationale*: where and ‘=’ sit between blocks of text with different meaning, so those blocks should be separated visually. However, when, e.g., a function’s arguments sit on their own line(s), they have the same indentation level as the function’s body. Putting the ‘=’ on its own line, with half indentation, solves this problem.
+`where`, `=`, and guards sit between blocks of text with different meaning, so those blocks should be separated visually. However, when, e.g., a function’s arguments sit on their own line(s), they have the same indentation level as the function’s body. Putting the ‘=’ on its own line, with half indentation, solves this problem.
 
 ###### `where`
 
@@ -218,13 +218,28 @@ putValueInState
   = do
     <code goes here>
 
-
 eightyCharsFunctionName
     :: Bool
 eightyCharsFunctionName
   =
     someOtherFunction
 ```
+
+###### Guards
+
+Guards are always on their own line and indented two spaces, similar to `=` above. The `=` should be on the same line as `|`; consider giving names to long conditions in a `where` clause, not only to keep the code style cleaner, but more importantly to make the code easier to understand. If the body following `=` is short enough, it can remain on the same line; otherwise, it should be on the next line indented two spaces from the guard.
+
+```.hs
+branchingFunction a b
+  | a == b = shortFunctionBody
+  | someComplexCondition =
+    veryLongFunctionBodyExceedingColumnWidth
+  | otherwise = _
+  where
+    someComplexCondition = _
+```
+
+
 
 ##### `if`
 
