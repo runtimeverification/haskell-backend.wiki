@@ -82,6 +82,24 @@ But this cannot be a hard rule and the code used in the example above may need s
 
 #### Special cases
 
+##### Instances
+
+Format instances like this:
+
+```
+instance (constraints) => Class Type
+
+instance (long-constraints-that-fit-on-a-line)
+    => Class Type
+
+instance
+    ( constraints
+    , one
+    , per
+    , line
+    ) => Class Type
+```
+
 ##### Operators
 
 When splitting expressions formed of multiple applications of the same operator, split before the operator and prefer putting each term on its own line, indented at the same level as the first term, e.g.
