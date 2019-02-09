@@ -1,3 +1,3 @@
 Welcome to the kore wiki!
 
-Please see the [style guide](/kframework/kore/wiki/Coding-Standards)
+Please see the [style guide/coding standards](/kframework/kore/wiki/Coding-Standards)
