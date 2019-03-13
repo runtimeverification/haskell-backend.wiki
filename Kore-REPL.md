@@ -16,7 +16,7 @@ $ stack build
 The REPL is currently setup to work with the `imp` proofs under the repository:
 
 ```bash
-$ cd src/main/k/woking/imp
+$ cd src/main/k/working/imp
 $ make prove/max-spec.krepl
 ```
 
