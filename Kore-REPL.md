@@ -37,3 +37,7 @@ $ /path/to/kore-repl path/to/vdefinition.kore --module VERIFICATION --prove /pat
 ```
 
 Note you will have to manually compile to `kore` to obtain `vdefinition.kore` and `spec.kore` if you chose to run `kore-repl` yourself.
+
+## Interrupting
+
+You can interrupt the `repl` while it is evaluating steps in order to stop long-running/infinite loops by pressing `Ctrl-C`. Please note that this not work if you run the repl through `kprove`. See above for how to run `kore-repl` directly.
