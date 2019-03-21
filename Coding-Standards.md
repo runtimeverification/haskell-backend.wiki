@@ -394,6 +394,8 @@ One blank line may also be used to separated definitions in a `where` clause.
 
 `import` statements must be separated into groups with one blank line (see below).
 
+One blank line may be used between a definition and its `where` clause.
+
 ### Whitespace
 
 Surround binary operators with a single space on either side. Use your better judgement for the insertion of spaces around arithmetic operators but always be consistent about whitespace on either side of a binary operator.
