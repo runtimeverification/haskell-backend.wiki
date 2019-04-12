@@ -1,3 +1,5 @@
+Suggest using \~\~*word*\~\~ to ~~remove~~ ones that won't change.
+
 * Kore/Step/Axiom/EvaluationStrategy.hs:76 AcceptsMultipleResults
 * Kore/AST/Sentence.hs:157 Alias
 * Kore/AST/Common.hs:308 And
