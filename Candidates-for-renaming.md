@@ -51,11 +51,11 @@ Suggest using \~\~*word*\~\~ to ~~remove~~ ones that won't change.
 * **Remove** Kore/AST/Pure.hs:489 CommonPurePatternStub
 * **Remove** Kore/Step/Pattern.hs:69 CommonStepPattern
 * Kore/OnePath/Step.hs:161 CommonStrategyPattern
-* Kore/Attribute/Sort/Concat/Concat.hs:23 Concat
+* ~~Kore/Attribute/Sort/Concat/Concat.hs:23 Concat~~
 * Kore/AST/Common.hs:191 Concrete
 * ~~Kore/Attribute/Axiom/Concrete.hs:29 Concrete~~
-* Kore/AST/Pure.hs:331 ConcretePurePattern
-* Kore/Step/Pattern.hs:71 ConcreteStepPattern
+* **Rename** Kore/AST/Pure.hs:331 ConcretePurePattern following plan for `PurePattern`
+* **Rename** Kore/Step/Pattern.hs:71 ConcreteStepPattern following plan for `StepPattern`
 * Kore/Exec.hs:95 Config
 * Kore/Step/Search.hs:83 Config
 * SMT.hs:76 Config
@@ -77,7 +77,7 @@ Suggest using \~\~*word*\~\~ to ~~remove~~ ones that won't change.
 * Kore/Builtin/Builtin.hs:189 DomainValueVerifiers
 * ~~Kore/Attribute/Sort/Element/Element.hs:23 Element~~
 * Kore/Step/Simplification/Data.hs:188 Environment
-* Kore/AST/MetaOrObject.hs:83 EqMetaOrObject
+* **Remove** Kore/AST/MetaOrObject.hs:83 EqMetaOrObject
 * Kore/Exec.hs:104 Equality
 * Kore/Step/Rule.hs:92 EqualityRule
 * ~~Kore/AST/Common.hs:546 Equals~~
@@ -128,8 +128,8 @@ Suggest using \~\~*word*\~\~ to ~~remove~~ ones that won't change.
 * **Remove** Kore/AST/MetaOrObject.hs:51 IsMetaOrObject
 * Kore/Domain/Builtin.hs:70 Key
 * **Remove** Kore/AST/Sentence.hs:742 KoreDefinition
-* Kore/IndexedModule/IndexedModule.hs:342 KoreImplicitIndexedModule
-* Kore/IndexedModule/IndexedModule.hs:245 KoreIndexedModule
+* **Remove** Kore/IndexedModule/IndexedModule.hs:342 KoreImplicitIndexedModule
+* **Remove** Kore/IndexedModule/IndexedModule.hs:245 KoreIndexedModule
 * Kore/Logger/Output.hs:67 KoreLogOptions
 * Kore/Logger/Output.hs:56 KoreLogType
 * **Remove** Kore/AST/Sentence.hs:740 KoreModule
@@ -153,7 +153,7 @@ Suggest using \~\~*word*\~\~ to ~~remove~~ ones that won't change.
 * Kore/Logger/Output.hs:75 LogMessageWithTimestamp
 * SimpleSMT.hs:1066 Logger
 * Kore/AST/Common.hs:234 MLPatternType
-* Data/Map/Class.hs:13 MapClass
+* **Remove** Data/Map/Class.hs:13 MapClass
 * **Remove** Kore/AST/MetaOrObject.hs:43 Meta
 * **Remove** Kore/Sort.hs:127 MetaBasicSortType
 * **Remove** Kore/MetaML/AST.hs:58 MetaDefinition
@@ -170,8 +170,8 @@ Suggest using \~\~*word*\~\~ to ~~remove~~ ones that won't change.
 * Kore/IndexedModule/MetadataTools.hs:35 MetadataTools
 * ~~Kore/AST/Sentence.hs:548 Module~~
 * ~~Kore/AST/Sentence.hs:275 ModuleName~~
-* Control/Monad/Counter.hs:126 MonadCounter
-* SMT.hs:121 MonadSMT
+* ~~Control/Monad/Counter.hs:126 MonadCounter~~
+* ~~SMT.hs:121 MonadSMT~~
 * Kore/Step/Representation/MultiAnd.hs:42 MultiAnd
 * Kore/Step/Representation/MultiOr.hs:61 MultiOr
 * ~~Kore/AST/Common.hs:915 Next~~
@@ -239,7 +239,7 @@ Suggest using \~\~*word*\~\~ to ~~remove~~ ones that won't change.
 * ~~Kore/Step/Rule.hs:98 RewriteRule~~
 * ~~Kore/AST/Common.hs:1058 Rewrites~~
 * Kore/Step/Rule.hs:66 RulePattern
-* SimpleSMT.hs:215 SExpr
+* ~~SimpleSMT.hs:215 SExpr~~
 * SMT.hs:117 SMT
 * Kore/Step/SMT/Sorts.hs:81 SMTConstructor
 * Kore/Step/SMT/Sorts.hs:88 SMTDataType
@@ -256,7 +256,7 @@ Suggest using \~\~*word*\~\~ to ~~remove~~ ones that won't change.
 * Kore/Parser/ParserImpl.hs:877 SentenceType
 * Kore/Logger.hs:38 Severity
 * **Remove** Kore/AST/MetaOrObject.hs:82 ShowMetaOrObject
-* Kore/Attribute/Simplification.hs:38 Simplification
+* ~~Kore/Attribute/Simplification.hs:38 Simplification~~
 * Kore/Step/Simplification/Data.hs:78 SimplificationProof
 * Kore/Step/Simplification/AndTerms.hs:87 SimplificationTarget
 * Kore/Step/Simplification/AndTerms.hs:87 SimplificationTarget
@@ -281,8 +281,8 @@ Suggest using \~\~*word*\~\~ to ~~remove~~ ones that won't change.
 * Kore/Builtin/Builtin.hs:159 SortVerifier
 * **Remove** Kore/AST/Common.hs:1276 SortedPattern
 * Kore/AST/Common.hs:214 SortedVariable
-* Kore/Attribute/Source.hs:31 Source
-* Kore/Attribute/SourceLocation.hs:37 SourceLocation
+* ~~Kore/Attribute/Source.hs:31 Source~~
+* ~~Kore/Attribute/SourceLocation.hs:37 SourceLocation~~
 * Kore/Step/Error.hs:26 StepError
 * **Rename** Kore/Step/Pattern.hs:66 `StepPattern` to `Step.Pattern` (Rationale: We should be able to use it unqualified in the `Step` tree because it is the only pattern type used there.)
 * Kore/Step/Simplification/Data.hs:306 StepPatternSimplifier
@@ -301,8 +301,8 @@ Suggest using \~\~*word*\~\~ to ~~remove~~ ones that won't change.
 * Kore/Unification/Substitution.hs:48 Substitution
 * Kore/Unification/Error.hs:46 SubstitutionError
 * Data/Sup.hs:32 Sup
-* Kore/AST/Sentence.hs:124 Symbol
-* Kore/Attribute/Symbol.hs:89 Symbol
+* ~~Kore/AST/Sentence.hs:124 Symbol~~
+* ~~Kore/Attribute/Symbol.hs:89 Symbol~~
 * Kore/AST/Common.hs:96 SymbolOrAlias
 * Kore/Builtin/Builtin.hs:169 SymbolVerifier
 * Kore/Builtin/Builtin.hs:179 SymbolVerifiers
@@ -322,7 +322,7 @@ Suggest using \~\~*word*\~\~ to ~~remove~~ ones that won't change.
 * Kore/Proof/Functional.hs:71 TotalProof
 * Kore/Step/Transition.hs:50 TransitionT
 * Kore/Step/SMT/Translate.hs:262 Translator
-* Kore/Attribute/Trusted.hs:32 Trusted
+* ~~Kore/Attribute/Trusted.hs:32 Trusted~~
 * Kore/Proof/Unification.hs:86 UnificationError
 * Kore/Unification/Error.hs:34 UnificationError
 * Kore/Unification/Error.hs:27 UnificationOrSubstitutionError
@@ -341,7 +341,7 @@ Suggest using \~\~*word*\~\~ to ~~remove~~ ones that won't change.
 * Kore/Unparser.hs:58 Unparse
 * **Rename** Kore/Annotation/Valid.hs:31 `Valid` to `Kore.Attribute.Pattern.Pattern` (Rationale: Import qualified as `Attribute.Pattern`; these are attributes of patterns.)
 * Kore/Proof/Value.hs:74 Value
-* SimpleSMT.hs:207 Value
+* ~~SimpleSMT.hs:207 Value~~
 * Kore/Proof/Value.hs:50 ValueF
 * Kore/Proof/Proof.hs:80 Var
 * Kore/Step/SMT/Translate.hs:260 VarContext
