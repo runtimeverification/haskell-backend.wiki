@@ -41,15 +41,15 @@ Suggest using \~\~*word*\~\~ to ~~remove~~ ones that won't change.
 * Kore/Step/Axiom/Data.hs:165 CommonAttemptedAxiom
 * Kore/Step/Representation/ExpandedPattern.hs:69 CommonExpandedPattern
 * Kore/Domain/External.hs:74 CommonExternalPattern
-* Kore/AST/Kore.hs:436 CommonKorePattern
-* Kore/MetaML/AST.hs:62 CommonMetaPattern
+* **Remove** Kore/AST/Kore.hs:436 CommonKorePattern
+* **Remove** Kore/MetaML/AST.hs:62 CommonMetaPattern
 * Kore/Step/Representation/OrOfExpandedPattern.hs:65 CommonOrOfExpandedPattern
 * Kore/Step/Representation/OrOfExpandedPattern.hs:71 CommonOrOfPredicateSubstitution
 * Kore/Predicate/Predicate.hs:107 CommonPredicate
 * Kore/Step/Representation/PredicateSubstitution.hs:40 CommonPredicateSubstitution
-* Kore/AST/Pure.hs:327 CommonPurePattern
-* Kore/AST/Pure.hs:489 CommonPurePatternStub
-* Kore/Step/Pattern.hs:69 CommonStepPattern
+* **Remove** Kore/AST/Pure.hs:327 CommonPurePattern
+* **Remove** Kore/AST/Pure.hs:489 CommonPurePatternStub
+* **Remove** Kore/Step/Pattern.hs:69 CommonStepPattern
 * Kore/OnePath/Step.hs:161 CommonStrategyPattern
 * Kore/Attribute/Sort/Concat/Concat.hs:23 Concat
 * Kore/AST/Common.hs:191 Concrete
@@ -88,7 +88,7 @@ Suggest using \~\~*word*\~\~ to ~~remove~~ ones that won't change.
 * Kore/Step/Strategy.hs:215 ExecutionGraph
 * ~~Kore/AST/Common.hs:602 Exists~~
 * Kore/Step/Simplification/Application.hs:45 ExpandedApplication
-* Kore/Step/Representation/ExpandedPattern.hs:64 ExpandedPattern
+* **Rename** Kore/Step/Representation/ExpandedPattern.hs:64 `ExpandedPattern` to `Configuration` (Rationale: It's a program configuration in the K semantics.)
 * Kore/Domain/External.hs:38 External
 * Kore/AST/Identifier.hs:40 FileLocation
 * Kore/ASTPrettyPrint.hs:68 Flags
@@ -125,22 +125,22 @@ Suggest using \~\~*word*\~\~ to ~~remove~~ ones that won't change.
 * Kore/Domain/Builtin.hs:140 InternalList
 * Kore/Domain/Builtin.hs:94 InternalMap
 * Kore/Domain/Builtin.hs:184 InternalSet
-* Kore/AST/MetaOrObject.hs:51 IsMetaOrObject
+* **Remove** Kore/AST/MetaOrObject.hs:51 IsMetaOrObject
 * Kore/Domain/Builtin.hs:70 Key
-* Kore/AST/Sentence.hs:742 KoreDefinition
+* **Remove** Kore/AST/Sentence.hs:742 KoreDefinition
 * Kore/IndexedModule/IndexedModule.hs:342 KoreImplicitIndexedModule
 * Kore/IndexedModule/IndexedModule.hs:245 KoreIndexedModule
 * Kore/Logger/Output.hs:67 KoreLogOptions
 * Kore/Logger/Output.hs:56 KoreLogType
-* Kore/AST/Sentence.hs:740 KoreModule
-* Kore/AST/Kore.hs:198 KorePattern
-* Kore/AST/Sentence.hs:700 KoreSentence
-* Kore/AST/Sentence.hs:645 KoreSentenceAlias
-* Kore/AST/Sentence.hs:663 KoreSentenceAxiom
-* Kore/AST/Sentence.hs:676 KoreSentenceHook
-* Kore/AST/Sentence.hs:657 KoreSentenceImport
-* Kore/AST/Sentence.hs:670 KoreSentenceSort
-* Kore/AST/Sentence.hs:651 KoreSentenceSymbol
+* **Remove** Kore/AST/Sentence.hs:740 KoreModule
+* **Remove** Kore/AST/Kore.hs:198 KorePattern
+* **Remove** Kore/AST/Sentence.hs:700 KoreSentence
+* **Remove** Kore/AST/Sentence.hs:645 KoreSentenceAlias
+* **Remove** Kore/AST/Sentence.hs:663 KoreSentenceAxiom
+* **Remove** Kore/AST/Sentence.hs:676 KoreSentenceHook
+* **Remove** Kore/AST/Sentence.hs:657 KoreSentenceImport
+* **Remove** Kore/AST/Sentence.hs:670 KoreSentenceSort
+* **Remove** Kore/AST/Sentence.hs:651 KoreSentenceSymbol
 * Kore/Attribute/Label.hs:28 Label
 * Kore/Proof/Proof.hs:127 LargeRule
 * Data/Limit.hs:27 Limit
@@ -154,19 +154,19 @@ Suggest using \~\~*word*\~\~ to ~~remove~~ ones that won't change.
 * SimpleSMT.hs:1066 Logger
 * Kore/AST/Common.hs:234 MLPatternType
 * Data/Map/Class.hs:13 MapClass
-* Kore/AST/MetaOrObject.hs:43 Meta
-* Kore/Sort.hs:127 MetaBasicSortType
-* Kore/MetaML/AST.hs:58 MetaDefinition
-* Kore/MetaML/AST.hs:40 MetaMLPattern
-* Kore/MetaML/AST.hs:55 MetaModule
-* Kore/AST/MetaOrObject.hs:64 MetaOrObject
-* Kore/MetaML/AST.hs:72 MetaPatternStub
-* Kore/MetaML/AST.hs:52 MetaSentence
-* Kore/MetaML/AST.hs:45 MetaSentenceAlias
-* Kore/MetaML/AST.hs:43 MetaSentenceAxiom
-* Kore/MetaML/AST.hs:49 MetaSentenceImport
-* Kore/MetaML/AST.hs:47 MetaSentenceSymbol
-* Kore/Sort.hs:138 MetaSortType
+* **Remove** Kore/AST/MetaOrObject.hs:43 Meta
+* **Remove** Kore/Sort.hs:127 MetaBasicSortType
+* **Remove** Kore/MetaML/AST.hs:58 MetaDefinition
+* **Remove** Kore/MetaML/AST.hs:40 MetaMLPattern
+* **Remove** Kore/MetaML/AST.hs:55 MetaModule
+* **Remove** Kore/AST/MetaOrObject.hs:64 MetaOrObject
+* **Remove** Kore/MetaML/AST.hs:72 MetaPatternStub
+* **Remove** Kore/MetaML/AST.hs:52 MetaSentence
+* **Remove** Kore/MetaML/AST.hs:45 MetaSentenceAlias
+* **Remove** Kore/MetaML/AST.hs:43 MetaSentenceAxiom
+* **Remove** Kore/MetaML/AST.hs:49 MetaSentenceImport
+* **Remove** Kore/MetaML/AST.hs:47 MetaSentenceSymbol
+* **Remove** Kore/Sort.hs:138 MetaSortType
 * Kore/IndexedModule/MetadataTools.hs:35 MetadataTools
 * ~~Kore/AST/Sentence.hs:548 Module~~
 * ~~Kore/AST/Sentence.hs:275 ModuleName~~
@@ -177,7 +177,7 @@ Suggest using \~\~*word*\~\~ to ~~remove~~ ones that won't change.
 * ~~Kore/AST/Common.hs:915 Next~~
 * Kore/Repl/Interpreter.hs:255 NodeStates
 * ~~Kore/AST/Common.hs:962 Not~~
-* Kore/Annotation/Null.hs:19 Null
+* **Remove** Kore/Annotation/Null.hs:19 `Null`, replace with `Kore.Attribute.Null.Null`.
 * Kore/Attribute/Null.hs:26 Null
 * Kore/AST/MetaOrObject.hs:48 Object
 * ~~Kore/AST/Common.hs:1009 Or~~
@@ -186,7 +186,7 @@ Suggest using \~\~*word*\~\~ to ~~remove~~ ones that won't change.
 * Kore/Step/Representation/OrOfExpandedPattern.hs:59 OrOfPredicate
 * Kore/Step/Representation/OrOfExpandedPattern.hs:54 OrOfPredicateSubstitution
 * Kore/Step/Representation/OrOfExpandedPattern.hs:43 OrOfPredicated
-* Kore/AST/MetaOrObject.hs:84 OrdMetaOrObject
+* **Remove** Kore/AST/MetaOrObject.hs:84 `OrdMetaOrObject`
 * ~~Kore/Attribute/Overload.hs:26 Overload~~
 * Kore/Attribute/Parser.hs:79 ParseAttributes
 * Kore/Attribute/Parser.hs:75 ParseError
@@ -198,16 +198,16 @@ Suggest using \~\~*word*\~\~ to ~~remove~~ ones that won't change.
 * SimpleSMT.hs:259 Parser
 * Kore/Step/PatternAttributes.hs:111 PartialPatternProof
 * Kore/Proof/Proof.hs:116 Path
-* Kore/AST/Common.hs:1141 Pattern
-* Kore/MetaML/AST.hs:69 PatternMetaType
-* Kore/AST/Common.hs:1295 PatternStub
+* **Rename** Kore/AST/Common.hs:1141 `Pattern` to `PatternF` (Rationale: This is the "base functor" of the pattern types, and base functors are traditionally named this way.)
+* **Remove** Kore/MetaML/AST.hs:69 `PatternMetaType`
+* **Remove** Kore/AST/Common.hs:1295 `PatternStub`
 * Kore/ASTVerifier/PatternVerifier.hs:83 PatternVerifier
 * Kore/Predicate/Predicate.hs:102 Predicate
-* Kore/Step/Representation/PredicateSubstitution.hs:37 PredicateSubstitution
+* **Rename** Kore/Step/Representation/PredicateSubstitution.hs:37 `PredicateSubstitution` to `Unification.Condition` (Rationale: This is always some condition arising from unification. Use a qualified name outside of unification, allowing unqualified use inside unification, where it is the only species of `Condition` we are concerned with.)
 * Kore/Step/Substitution.hs:61 PredicateSubstitutionMerger
 * Kore/Step/Substitution.hs:61 PredicateSubstitutionMerger
 * Kore/Step/Simplification/Data.hs:330 PredicateSubstitutionSimplifier
-* Kore/Step/Representation/Predicated.hs:54 Predicated
+* **Rename** Kore/Step/Representation/Predicated.hs:54 `Predicated` to `Conditional` (Rationale: Following the renaming of `PredicateSubstitution` above.)
 * Kore/ASTPrettyPrint.hs:73 PrettyPrint
 * Kore/OnePath/Step.hs:74 Prim
 * Kore/Step.hs:70 Prim
@@ -217,16 +217,16 @@ Suggest using \~\~*word*\~\~ to ~~remove~~ ones that won't change.
 * Kore/Proof/Proof.hs:120 Proof
 * Kore/Proof/Proof.hs:101 Prop
 * Kore/Proof/Proof.hs:93 PropF
-* Kore/AST/Sentence.hs:980 PureDefinition
-* Kore/AST/Sentence.hs:977 PureModule
-* Kore/AST/Pure.hs:92 PurePattern
-* Kore/AST/Pure.hs:482 PurePatternStub
-* Kore/AST/Sentence.hs:829 PureSentence
-* Kore/AST/Sentence.hs:814 PureSentenceAlias
-* Kore/AST/Sentence.hs:810 PureSentenceAxiom
-* Kore/AST/Sentence.hs:826 PureSentenceHook
-* Kore/AST/Sentence.hs:822 PureSentenceImport
-* Kore/AST/Sentence.hs:818 PureSentenceSymbol
+* **Remove** Kore/AST/Sentence.hs:980 `PureDefinition`
+* **Remove** Kore/AST/Sentence.hs:977 `PureModule`
+* **Rename** Kore/AST/Pure.hs:92 `PurePattern` to `Step.Pattern` and `Parser.Pattern` (Rationale: The parser and stepper operate on different representations of a Kore pattern, and the `ASTVerifier` takes one into the other. Using separate pattern types lets each domain change independently.)
+* **Remove** Kore/AST/Pure.hs:482 `PurePatternStub`
+* **Remove** Kore/AST/Sentence.hs:829 `PureSentence`
+* **Remove** Kore/AST/Sentence.hs:814 `PureSentenceAlias`
+* **Remove** Kore/AST/Sentence.hs:810 `PureSentenceAxiom`
+* **Remove** Kore/AST/Sentence.hs:826 `PureSentenceHook`
+* **Remove** Kore/AST/Sentence.hs:822 `PureSentenceImport`
+* **Remove** Kore/AST/Sentence.hs:818 `PureSentenceSymbol`
 * Kore/Step/Rule.hs:112 QualifiedAxiomPattern
 * Kore/Repl/Data.hs:53 ReplCommand
 * Kore/Repl/Interpreter.hs:95 ReplM
@@ -284,7 +284,7 @@ Suggest using \~\~*word*\~\~ to ~~remove~~ ones that won't change.
 * Kore/Attribute/Source.hs:31 Source
 * Kore/Attribute/SourceLocation.hs:37 SourceLocation
 * Kore/Step/Error.hs:26 StepError
-* Kore/Step/Pattern.hs:66 StepPattern
+* **Rename** Kore/Step/Pattern.hs:66 `StepPattern` to `Step.Pattern` (Rationale: We should be able to use it unqualified in the `Step` tree because it is the only pattern type used there.)
 * Kore/Step/Simplification/Data.hs:306 StepPatternSimplifier
 * Kore/Step/Proof.hs:34 StepProof
 * Kore/Step/Proof.hs:60 StepProofAtom
@@ -328,18 +328,18 @@ Suggest using \~\~*word*\~\~ to ~~remove~~ ones that won't change.
 * Kore/Unification/Error.hs:27 UnificationOrSubstitutionError
 * Kore/Step/Step.hs:89 UnificationProcedure
 * Kore/Unification/Data.hs:31 UnificationProof
-* Kore/AST/MetaOrObject.hs:79 Unified
-* Kore/AST/Kore.hs:84 UnifiedPattern
-* Kore/AST/Common.hs:1348 UnifiedPatternInterface
-* Kore/Step/Step.hs:121 UnifiedRule
-* Kore/AST/Sentence.hs:683 UnifiedSentence
-* Kore/AST/Kore.hs:444 UnifiedSort
-* Kore/AST/Kore.hs:443 UnifiedSortVariable
+* **Remove** Kore/AST/MetaOrObject.hs:79 Unified
+* **Remove** Kore/AST/Kore.hs:84 UnifiedPattern
+* **Remove** Kore/AST/Common.hs:1348 UnifiedPatternInterface
+* **Remove** Kore/Step/Step.hs:121 UnifiedRule
+* **Remove** Kore/AST/Sentence.hs:683 UnifiedSentence
+* **Remove** Kore/AST/Kore.hs:444 UnifiedSort
+* **Remove** Kore/AST/Kore.hs:443 UnifiedSortVariable
 * ~~Kore/Attribute/Axiom/Unit.hs:28 Unit~~
 * ~~Kore/Attribute/Sort/Unit/Unit.hs:23 Unit~~
 * Kore/ASTVerifier/SentenceVerifier.hs:52 UnparameterizedId
 * Kore/Unparser.hs:58 Unparse
-* Kore/Annotation/Valid.hs:31 Valid
+* **Rename** Kore/Annotation/Valid.hs:31 `Valid` to `Kore.Attribute.Pattern.Pattern` (Rationale: Import qualified as `Attribute.Pattern`; these are attributes of patterns.)
 * Kore/Proof/Value.hs:74 Value
 * SimpleSMT.hs:207 Value
 * Kore/Proof/Value.hs:50 ValueF
@@ -347,27 +347,27 @@ Suggest using \~\~*word*\~\~ to ~~remove~~ ones that won't change.
 * Kore/Step/SMT/Translate.hs:260 VarContext
 * ~~Kore/AST/Common.hs:131 Variable~~
 * Kore/Step/Proof.hs:79 VariableRenaming
-* Kore/AST/Sentence.hs:707 VerifiedKoreDefinition
-* Kore/AST/Sentence.hs:705 VerifiedKoreModule
-* Kore/AST/Kore.hs:440 VerifiedKorePattern
-* Kore/AST/Sentence.hs:702 VerifiedKoreSentence
-* Kore/AST/Sentence.hs:647 VerifiedKoreSentenceAlias
-* Kore/AST/Sentence.hs:665 VerifiedKoreSentenceAxiom
-* Kore/AST/Sentence.hs:678 VerifiedKoreSentenceHook
-* Kore/AST/Sentence.hs:659 VerifiedKoreSentenceImport
-* Kore/AST/Sentence.hs:672 VerifiedKoreSentenceSort
-* Kore/AST/Sentence.hs:653 VerifiedKoreSentenceSymbol
+* **Remove** Kore/AST/Sentence.hs:707 VerifiedKoreDefinition
+* **Remove** Kore/AST/Sentence.hs:705 VerifiedKoreModule
+* **Remove** Kore/AST/Kore.hs:440 VerifiedKorePattern
+* **Remove** Kore/AST/Sentence.hs:702 VerifiedKoreSentence
+* **Remove** Kore/AST/Sentence.hs:647 VerifiedKoreSentenceAlias
+* **Remove** Kore/AST/Sentence.hs:665 VerifiedKoreSentenceAxiom
+* **Remove** Kore/AST/Sentence.hs:678 VerifiedKoreSentenceHook
+* **Remove** Kore/AST/Sentence.hs:659 VerifiedKoreSentenceImport
+* **Remove** Kore/AST/Sentence.hs:672 VerifiedKoreSentenceSort
+* **Remove** Kore/AST/Sentence.hs:653 VerifiedKoreSentenceSymbol
 * Kore/IndexedModule/IndexedModule.hs:248 VerifiedModule
-* Kore/AST/Sentence.hs:889 VerifiedPureDefinition
-* Kore/AST/Sentence.hs:887 VerifiedPureModule
-* Kore/AST/Pure.hs:339 VerifiedPurePattern
-* Kore/AST/Sentence.hs:876 VerifiedPureSentence
-* Kore/AST/Sentence.hs:842 VerifiedPureSentenceAlias
-* Kore/AST/Sentence.hs:855 VerifiedPureSentenceAxiom
-* Kore/AST/Sentence.hs:868 VerifiedPureSentenceHook
-* Kore/AST/Sentence.hs:847 VerifiedPureSentenceImport
-* Kore/AST/Sentence.hs:860 VerifiedPureSentenceSort
-* Kore/AST/Sentence.hs:834 VerifiedPureSentenceSymbol
+* **Rename** Kore/AST/Sentence.hs:889 `VerifiedPureDefinition` to `VerifiedDefinition`
+* **Rename** Kore/AST/Sentence.hs:887 `VerifiedPureModule` to `VerifiedModule`
+* **Remove** Kore/AST/Pure.hs:339 `VerifiedPurePattern`
+* **Rename** Kore/AST/Sentence.hs:876 `VerifiedPureSentence` to `VerifiedSentence`
+* **Rename** Kore/AST/Sentence.hs:842 `VerifiedPureSentenceAlias` to `VerifiedSentenceAlias`
+* **Rename** Kore/AST/Sentence.hs:855 `VerifiedPureSentenceAxiom` to `VerifiedSentenceAxiom`
+* **Rename** Kore/AST/Sentence.hs:868 `VerifiedPureSentenceHook` to `VerifiedSentenceHook`
+* **Rename** Kore/AST/Sentence.hs:847 `VerifiedPureSentenceImport` to `VerifiedSentenceImport`
+* **Rename** Kore/AST/Sentence.hs:860 `VerifiedPureSentenceSort` to `VerifiedSentenceSort`
+* **Rename** Kore/AST/Sentence.hs:834 `VerifiedPureSentenceSymbol` to `VerifiedSentenceSymbol`
 * Kore/Builtin/Builtin.hs:194 Verifiers
 * Kore/ASTVerifier/Error.hs:15 VerifyError
 * Kore/ASTVerifier/Error.hs:18 VerifySuccess
