@@ -6,8 +6,8 @@ Suggest using \~\~*word*\~\~ to ~~remove~~ ones that won't change.
 * Kore/Step/Representation/MultiAnd.hs:73 AndBool
 * ~~Kore/AST/Common.hs:356 Application~~
 * Kore/ASTHelpers.hs:37 ApplicationSorts
-* Kore/AST/Sentence.hs:640 AsSentence
-* Kore/Attribute/Assoc.hs:28 Assoc
+* **Remove** Kore/AST/Sentence.hs:640 AsSentence
+* ~~Kore/Attribute/Assoc.hs:28 Assoc~~
 * Kore/AST/Identifier.hs:58 AstLocation
 * Kore/AST/AstWithLocation.hs:26 AstWithLocation
 * Kore/Step/Axiom/Data.hs:154 AttemptedAxiom
@@ -30,14 +30,14 @@ Suggest using \~\~*word*\~\~ to ~~remove~~ ones that won't change.
 * Kore/Step/Axiom/Data.hs:106 BuiltinAndAxiomSimplifierMap
 * ~~Kore/AST/Common.hs:445 Ceil~~
 * Kore/Parser/CharDict.hs:22 CharDict
-* Kore/AST/Common.hs:79 CharLiteral
+* ~~Kore/AST/Common.hs:79 CharLiteral~~
 * Kore/Parser/CharSet.hs:23 CharSet
 * Kore/Step/Strategy.hs:224 ChildNode
 * Kore/AST/BuildersImpl.hs:21 ChildSort
 * ~~Kore/OnePath/Verification.hs:116 Claim~~
 * Kore/Repl/Data.hs:47 ClaimIndex
 * Kore/Unification/Error.hs:37 ClashReason
-* Kore/Attribute/Comm.hs:28 Comm
+* ~~Kore/Attribute/Comm.hs:28 Comm~~
 * Kore/Step/Axiom/Data.hs:165 CommonAttemptedAxiom
 * Kore/Step/Representation/ExpandedPattern.hs:69 CommonExpandedPattern
 * Kore/Domain/External.hs:74 CommonExternalPattern
@@ -53,7 +53,7 @@ Suggest using \~\~*word*\~\~ to ~~remove~~ ones that won't change.
 * Kore/OnePath/Step.hs:161 CommonStrategyPattern
 * Kore/Attribute/Sort/Concat/Concat.hs:23 Concat
 * Kore/AST/Common.hs:191 Concrete
-* Kore/Attribute/Axiom/Concrete.hs:29 Concrete
+* ~~Kore/Attribute/Axiom/Concrete.hs:29 Concrete~~
 * Kore/AST/Pure.hs:331 ConcretePurePattern
 * Kore/Step/Pattern.hs:71 ConcreteStepPattern
 * Kore/Exec.hs:95 Config
@@ -64,15 +64,15 @@ Suggest using \~\~*word*\~\~ to ~~remove~~ ones that won't change.
 * Kore/Step/PatternAttributesError.hs:46 ConstructorLikeError
 * Kore/Proof/Functional.hs:80 ConstructorLikeProof
 * Kore/ASTVerifier/PatternVerifier.hs:72 Context
-* Control/Monad/Counter.hs:53 Counter
-* Control/Monad/Counter.hs:57 CounterT
+* ~~Control/Monad/Counter.hs:53 Counter~~
+* ~~Control/Monad/Counter.hs:57 CounterT~~
 * Kore/Debug.hs:93 DebugArg
 * Kore/Debug.hs:83 DebugPlace
 * Kore/Debug.hs:100 DebugResult
 * Kore/ASTVerifier/PatternVerifier.hs:61 DeclaredVariables
 * ~~Kore/AST/Sentence.hs:584 Definition~~
 * Kore/Domain/Class.hs:21 Domain
-* Kore/AST/Common.hs:497 DomainValue
+* ~~Kore/AST/Common.hs:497 DomainValue~~
 * Kore/Builtin/Builtin.hs:185 DomainValueVerifier
 * Kore/Builtin/Builtin.hs:189 DomainValueVerifiers
 * ~~Kore/Attribute/Sort/Element/Element.hs:23 Element~~
@@ -95,12 +95,12 @@ Suggest using \~\~*word*\~\~ to ~~remove~~ ones that won't change.
 * ~~Kore/AST/Common.hs:657 Floor~~
 * ~~Kore/AST/Common.hs:705 Forall~~
 * Kore/Variables/Fresh.hs:35 FreshVariable
-* Kore/Attribute/Function.hs:27 Function
+* ~Kore/Attribute/Function.hs:27 Function~
 * Kore/Builtin/Builtin.hs:145 Function
 * Kore/Step/PatternAttributesError.hs:24 FunctionError
 * Kore/Builtin/Builtin.hs:784 FunctionImplementation
 * Kore/Proof/Functional.hs:58 FunctionProof
-* Kore/Attribute/Functional.hs:28 Functional
+* ~Kore/Attribute/Functional.hs:28 Functional~
 * Kore/Step/PatternAttributesError.hs:35 FunctionalError
 * Kore/Proof/Functional.hs:32 FunctionalProof
 * Kore/Predicate/Predicate.hs:84 GenericPredicate
@@ -111,7 +111,7 @@ Suggest using \~\~*word*\~\~ to ~~remove~~ ones that won't change.
 * Kore/Builtin/Builtin.hs:147 HookedSortDescription
 * Kore/AST/Identifier.hs:101 Id
 * Kore/Parser/Lexeme.hs:150 IdKeywordParsing
-* Kore/Attribute/Idem.hs:28 Idem
+* ~~Kore/Attribute/Idem.hs:28 Idem~~
 * ~~Kore/AST/Common.hs:758 Iff~~
 * Kore/IndexedModule/IndexedModule.hs:338 ImplicitIndexedModule
 * ~~Kore/AST/Common.hs:806 Implies~~
@@ -141,7 +141,7 @@ Suggest using \~\~*word*\~\~ to ~~remove~~ ones that won't change.
 * **Remove** Kore/AST/Sentence.hs:657 KoreSentenceImport
 * **Remove** Kore/AST/Sentence.hs:670 KoreSentenceSort
 * **Remove** Kore/AST/Sentence.hs:651 KoreSentenceSymbol
-* Kore/Attribute/Label.hs:28 Label
+* ~~Kore/Attribute/Label.hs:28 Label~~
 * Kore/Proof/Proof.hs:127 LargeRule
 * Data/Limit.hs:27 Limit
 * Kore/Proof/LineBasedProof.hs:58 LineBasedProof
@@ -179,7 +179,7 @@ Suggest using \~\~*word*\~\~ to ~~remove~~ ones that won't change.
 * ~~Kore/AST/Common.hs:962 Not~~
 * **Remove** Kore/Annotation/Null.hs:19 `Null`, replace with `Kore.Attribute.Null.Null`.
 * Kore/Attribute/Null.hs:26 Null
-* Kore/AST/MetaOrObject.hs:48 Object
+* **Remove** Kore/AST/MetaOrObject.hs:48 Object
 * ~~Kore/AST/Common.hs:1009 Or~~
 * Kore/Step/Representation/MultiOr.hs:90 OrBool
 * Kore/Step/Representation/OrOfExpandedPattern.hs:49 OrOfExpandedPattern
@@ -202,7 +202,7 @@ Suggest using \~\~*word*\~\~ to ~~remove~~ ones that won't change.
 * **Remove** Kore/MetaML/AST.hs:69 `PatternMetaType`
 * **Remove** Kore/AST/Common.hs:1295 `PatternStub`
 * Kore/ASTVerifier/PatternVerifier.hs:83 PatternVerifier
-* Kore/Predicate/Predicate.hs:102 Predicate
+* ~~Kore/Predicate/Predicate.hs:102 Predicate~~
 * **Rename** Kore/Step/Representation/PredicateSubstitution.hs:37 `PredicateSubstitution` to `Unification.Condition` (Rationale: This is always some condition arising from unification. Use a qualified name outside of unification, allowing unqualified use inside unification, where it is the only species of `Condition` we are concerned with.)
 * Kore/Step/Substitution.hs:61 PredicateSubstitutionMerger
 * Kore/Step/Substitution.hs:61 PredicateSubstitutionMerger
@@ -255,7 +255,7 @@ Suggest using \~\~*word*\~\~ to ~~remove~~ ones that won't change.
 * Kore/AST/Sentence.hs:600 SentenceSymbolOrAlias
 * Kore/Parser/ParserImpl.hs:877 SentenceType
 * Kore/Logger.hs:38 Severity
-* Kore/AST/MetaOrObject.hs:82 ShowMetaOrObject
+* **Remove** Kore/AST/MetaOrObject.hs:82 ShowMetaOrObject
 * Kore/Attribute/Simplification.hs:38 Simplification
 * Kore/Step/Simplification/Data.hs:78 SimplificationProof
 * Kore/Step/Simplification/AndTerms.hs:87 SimplificationTarget
@@ -279,7 +279,7 @@ Suggest using \~\~*word*\~\~ to ~~remove~~ ones that won't change.
 * Kore/Step/Simplification/AndTerms.hs:1161 SortInjectionSimplification
 * ~~Kore/Sort.hs:45 SortVariable~~
 * Kore/Builtin/Builtin.hs:159 SortVerifier
-* Kore/AST/Common.hs:1276 SortedPattern
+* **Remove** Kore/AST/Common.hs:1276 SortedPattern
 * Kore/AST/Common.hs:214 SortedVariable
 * Kore/Attribute/Source.hs:31 Source
 * Kore/Attribute/SourceLocation.hs:37 SourceLocation
