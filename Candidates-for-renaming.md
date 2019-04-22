@@ -3,6 +3,7 @@
 * **Rename** [Kore/AST/Pure.hs:92](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/Pure.hs#L92) `PurePattern` to `Step.Pattern` and `Parser.Pattern` (Rationale: The parser and stepper operate on different representations of a Kore pattern, and the `ASTVerifier` takes one into the other. Using separate pattern types lets each domain change independently.)
 * **Rename** [Kore/Step/Pattern.hs:66](https://github.com/kframework/kore/tree/master/kore/src/Kore/Step/Pattern.hs#L66) `StepPattern` to `Step.Pattern` (Rationale: We should be able to use it unqualified in the `Step` tree because it is the only pattern type used there.)
 
+(The above are the ones others are justified in terms of.)
 
 * **Rename** [Kore/AST/Pure.hs:331](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/Pure.hs#L331) ConcretePurePattern following plan for `PurePattern`
 * **Rename** [Kore/Step/Pattern.hs:71](https://github.com/kframework/kore/tree/master/kore/src/Kore/Step/Pattern.hs#L71) ConcreteStepPattern following plan for `StepPattern`
