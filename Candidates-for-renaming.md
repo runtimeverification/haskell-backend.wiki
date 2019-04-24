@@ -1,15 +1,14 @@
 ## Rename
 
-* **Rename** [Kore/AST/Pure.hs:92](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/Pure.hs#L92) `PurePattern` to `Step.Pattern` and `Parser.Pattern` (Rationale: The parser and stepper operate on different representations of a Kore pattern, and the `ASTVerifier` takes one into the other. Using separate pattern types lets each domain change independently.)
-* **Rename** [Kore/Step/Pattern.hs:66](https://github.com/kframework/kore/tree/master/kore/src/Kore/Step/Pattern.hs#L66) `StepPattern` to `Step.Pattern` (Rationale: We should be able to use it unqualified in the `Step` tree because it is the only pattern type used there.)
+* **Rename** [Kore/AST/Pure.hs:92](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/Pure.hs#L92) `PurePattern` to `Step.TermLike` and `Parser.Pattern` (Rationale: The parser and stepper operate on different representations of a Kore pattern, and the `ASTVerifier` takes one into the other. Using separate pattern types lets each domain change independently.)
+* **Rename** [Kore/Step/Pattern.hs:66](https://github.com/kframework/kore/tree/master/kore/src/Kore/Step/Pattern.hs#L66) `StepPattern` to `Step.TermLike` (Rationale: It is usually a term, or something like a term. We should be able to use it unqualified in the `Step` tree because it is the only term-like type used there.)
+* **Rename** [Kore/Step/Representation/ExpandedPattern.hs:64](https://github.com/kframework/kore/tree/master/kore/src/Kore/Step/Representation/ExpandedPattern.hs#L64) `ExpandedPattern` to `Step.Pattern` (Rationale: It is the primary type of pattern used in program execution. We should be able to use it unqualified in `Step` because it is *the* pattern type.)
 
-(The above are the ones others are justified in terms of.)
+The following are justified in terms of the names above:
 
 * **Rename** [Kore/AST/Pure.hs:331](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/Pure.hs#L331) ConcretePurePattern following plan for `PurePattern`
 * **Rename** [Kore/Step/Pattern.hs:71](https://github.com/kframework/kore/tree/master/kore/src/Kore/Step/Pattern.hs#L71) ConcreteStepPattern following plan for `StepPattern`
-* **Rename** [Kore/Step/Representation/ExpandedPattern.hs:64](https://github.com/kframework/kore/tree/master/kore/src/Kore/Step/Representation/ExpandedPattern.hs#L64) `ExpandedPattern` to `Configuration` (Rationale: It's a program configuration in the K semantics.)
 * **Rename** [Kore/AST/Common.hs:1141](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/Common.hs#L1141) `Pattern` to `PatternF` (Rationale: This is the "base functor" of the pattern types, and base functors are traditionally named this way.)
-* **Rename** [Kore/Step/Representation/PredicateSubstitution.hs:37](https://github.com/kframework/kore/tree/master/kore/src/Kore/Step/Representation/PredicateSubstitution.hs#L37) `PredicateSubstitution` to `Unification.Condition` (Rationale: This is always some condition arising from unification. Use a qualified name outside of unification, allowing unqualified use inside unification, where it is the only species of `Condition` we are concerned with.)
 * **Rename** [Kore/Step/Representation/Predicated.hs:54](https://github.com/kframework/kore/tree/master/kore/src/Kore/Step/Representation/Predicated.hs#L54) `Predicated` to `Conditional` (Rationale: Following the renaming of `PredicateSubstitution` above.)
 * **Rename** [Kore/Annotation/Valid.hs:31](https://github.com/kframework/kore/tree/master/kore/src/Kore/Annotation/Valid.hs#L31) `Valid` to `Kore.Attribute.Pattern.Pattern` (Rationale: Import qualified as `Attribute.Pattern`; these are attributes of patterns.)
 * **Rename** [Kore/AST/Sentence.hs:889](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/Sentence.hs#L889) `VerifiedPureDefinition` to `VerifiedDefinition`
@@ -21,6 +20,10 @@
 * **Rename** [Kore/AST/Sentence.hs:847](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/Sentence.hs#L847) `VerifiedPureSentenceImport` to `VerifiedSentenceImport`
 * **Rename** [Kore/AST/Sentence.hs:860](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/Sentence.hs#L860) `VerifiedPureSentenceSort` to `VerifiedSentenceSort`
 * **Rename** [Kore/AST/Sentence.hs:834](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/Sentence.hs#L834) `VerifiedPureSentenceSymbol` to `VerifiedSentenceSymbol`
+
+We have not reached an agreement on a new name for the following, but we agree they should be renamed:
+
+* [Kore/Step/Representation/PredicateSubstitution.hs:37](https://github.com/kframework/kore/tree/master/kore/src/Kore/Step/Representation/PredicateSubstitution.hs#L37) `PredicateSubstitution`
 
 ## Unclassified
 
