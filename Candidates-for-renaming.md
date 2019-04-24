@@ -244,7 +244,7 @@ We have not reached an agreement on a new name for the following, but we agree t
 ## Remove 
 
 * **Remove** [Kore/AST/Sentence.hs:640](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/Sentence.hs#L640) AsSentence
-* **Remove** [Kore/AST/Kore.hs:436](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/Kore.hs#L436) CommonKorePattern
+* ~~**Remove** [Kore/AST/Kore.hs:436](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/Kore.hs#L436) CommonKorePattern~~
 * ~~**Remove** [Kore/MetaML/AST.hs:62](https://github.com/kframework/kore/tree/master/kore/src/Kore/MetaML/AST.hs#L62) CommonMetaPattern~~
 * **Remove** [Kore/AST/Pure.hs:327](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/Pure.hs#L327) CommonPurePattern
 * **Remove** [Kore/AST/Pure.hs:489](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/Pure.hs#L489) CommonPurePatternStub
@@ -255,7 +255,7 @@ We have not reached an agreement on a new name for the following, but we agree t
 * **Remove** [Kore/IndexedModule/IndexedModule.hs:342](https://github.com/kframework/kore/tree/master/kore/src/Kore/IndexedModule/IndexedModule.hs#L342) KoreImplicitIndexedModule
 * **Remove** [Kore/IndexedModule/IndexedModule.hs:245](https://github.com/kframework/kore/tree/master/kore/src/Kore/IndexedModule/IndexedModule.hs#L245) KoreIndexedModule
 * ~~**Remove** [Kore/AST/Sentence.hs:740](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/Sentence.hs#L740) KoreModule~~
-* **Remove** [Kore/AST/Kore.hs:198](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/Kore.hs#L198) KorePattern
+* ~~**Remove** [Kore/AST/Kore.hs:198](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/Kore.hs#L198) KorePattern~~
 * ~~**Remove** [Kore/AST/Sentence.hs:700](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/Sentence.hs#L700) KoreSentence~~
 * ~~**Remove** [Kore/AST/Sentence.hs:645](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/Sentence.hs#L645) KoreSentenceAlias~~
 * ~~**Remove** [Kore/AST/Sentence.hs:663](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/Sentence.hs#L663) KoreSentenceAxiom~~
