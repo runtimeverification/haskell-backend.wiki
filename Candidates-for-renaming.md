@@ -232,7 +232,7 @@ We have not reached an agreement on a new name for the following, but we agree t
 * ~~**Remove** [Kore/AST/Kore.hs:436](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/Kore.hs#L436) CommonKorePattern~~
 * ~~**Remove** [Kore/MetaML/AST.hs:62](https://github.com/kframework/kore/tree/master/kore/src/Kore/MetaML/AST.hs#L62) CommonMetaPattern~~
 * **Remove** [Kore/AST/Pure.hs:327](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/Pure.hs#L327) CommonPurePattern
-* **Remove** [Kore/AST/Pure.hs:489](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/Pure.hs#L489) CommonPurePatternStub
+* ~~**Remove** [Kore/AST/Pure.hs:489](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/Pure.hs#L489) CommonPurePatternStub~~
 * **Remove** [Kore/Step/Pattern.hs:69](https://github.com/kframework/kore/tree/master/kore/src/Kore/Step/Pattern.hs#L69) CommonStepPattern
 * **Remove** [Kore/AST/MetaOrObject.hs:83](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/MetaOrObject.hs#L83) EqMetaOrObject
 * **Remove** [Kore/AST/MetaOrObject.hs:51](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/MetaOrObject.hs#L51) IsMetaOrObject
@@ -248,7 +248,7 @@ We have not reached an agreement on a new name for the following, but we agree t
 * ~~**Remove** [Kore/AST/Sentence.hs:657](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/Sentence.hs#L657) KoreSentenceImport~~
 * ~~**Remove** [Kore/AST/Sentence.hs:670](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/Sentence.hs#L670) KoreSentenceSort~~
 * ~~**Remove** [Kore/AST/Sentence.hs:651](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/Sentence.hs#L651) KoreSentenceSymbol~~
-* **Remove** Data/Map/Class.hs:13 MapClass
+* ~~**Remove** Data/Map/Class.hs:13 MapClass~~
 * **Remove** [Kore/AST/MetaOrObject.hs:43](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/MetaOrObject.hs#L43) Meta
 * **Remove** [Kore/Sort.hs:127](https://github.com/kframework/kore/tree/master/kore/src/Kore/Sort.hs#L127) MetaBasicSortType
 * ~~**Remove** [Kore/MetaML/AST.hs:58](https://github.com/kframework/kore/tree/master/kore/src/Kore/MetaML/AST.hs#L58) MetaDefinition~~
@@ -266,10 +266,10 @@ We have not reached an agreement on a new name for the following, but we agree t
 * **Remove** [Kore/AST/MetaOrObject.hs:48](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/MetaOrObject.hs#L48) Object
 * **Remove** [Kore/AST/MetaOrObject.hs:84](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/MetaOrObject.hs#L84) `OrdMetaOrObject`
 * ~~**Remove** [Kore/MetaML/AST.hs:69](https://github.com/kframework/kore/tree/master/kore/src/Kore/MetaML/AST.hs#L69) `PatternMetaType`~~
-* **Remove** [Kore/AST/Common.hs:1295](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/Common.hs#L1295) `PatternStub`
+* ~~**Remove** [Kore/AST/Common.hs:1295](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/Common.hs#L1295) `PatternStub`~~
 * **Remove** [Kore/AST/Sentence.hs:980](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/Sentence.hs#L980) `PureDefinition`
 * **Remove** [Kore/AST/Sentence.hs:977](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/Sentence.hs#L977) `PureModule`
-* **Remove** [Kore/AST/Pure.hs:482](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/Pure.hs#L482) `PurePatternStub`
+* ~~**Remove** [Kore/AST/Pure.hs:482](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/Pure.hs#L482) `PurePatternStub`~~
 * **Remove** [Kore/AST/Sentence.hs:829](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/Sentence.hs#L829) `PureSentence`
 * **Remove** [Kore/AST/Sentence.hs:814](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/Sentence.hs#L814) `PureSentenceAlias`
 * **Remove** [Kore/AST/Sentence.hs:810](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/Sentence.hs#L810) `PureSentenceAxiom`
@@ -277,7 +277,7 @@ We have not reached an agreement on a new name for the following, but we agree t
 * **Remove** [Kore/AST/Sentence.hs:822](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/Sentence.hs#L822) `PureSentenceImport`
 * **Remove** [Kore/AST/Sentence.hs:818](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/Sentence.hs#L818) `PureSentenceSymbol`
 * **Remove** [Kore/AST/MetaOrObject.hs:82](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/MetaOrObject.hs#L82) ShowMetaOrObject
-* **Remove** [Kore/AST/Common.hs:1276](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/Common.hs#L1276) SortedPattern
+* ~~**Remove** [Kore/AST/Common.hs:1276](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/Common.hs#L1276) SortedPattern~~
 * ~~**Remove** [Kore/AST/MetaOrObject.hs:79](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/MetaOrObject.hs#L79) Unified~~
 * ~~**Remove** [Kore/AST/Kore.hs:84](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/Kore.hs#L84) UnifiedPattern~~
 * **Remove** [Kore/AST/Common.hs:1348](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/Common.hs#L1348) UnifiedPatternInterface
