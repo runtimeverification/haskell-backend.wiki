@@ -65,7 +65,6 @@ We have not reached an agreement on a new name for the following, but we agree t
 * [Kore/Step/Search.hs:83](https://github.com/kframework/kore/tree/master/kore/src/Kore/Step/Search.hs#L83) Config
 * SMT.hs:76 Config
 * [Kore/Step/PatternAttributesError.hs:46](https://github.com/kframework/kore/tree/master/kore/src/Kore/Step/PatternAttributesError.hs#L46) ConstructorLikeError
-* [Kore/Proof/Functional.hs:80](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/Functional.hs#L80) ConstructorLikeProof
 * [Kore/ASTVerifier/PatternVerifier.hs:72](https://github.com/kframework/kore/tree/master/kore/src/Kore/ASTVerifier/PatternVerifier.hs#L72) Context
 * [Kore/Debug.hs:93](https://github.com/kframework/kore/tree/master/kore/src/Kore/Debug.hs#L93) DebugArg
 * [Kore/Debug.hs:83](https://github.com/kframework/kore/tree/master/kore/src/Kore/Debug.hs#L83) DebugPlace
@@ -90,9 +89,7 @@ We have not reached an agreement on a new name for the following, but we agree t
 * [Kore/Builtin/Builtin.hs:145](https://github.com/kframework/kore/tree/master/kore/src/Kore/Builtin/Builtin.hs#L145) Function
 * [Kore/Step/PatternAttributesError.hs:24](https://github.com/kframework/kore/tree/master/kore/src/Kore/Step/PatternAttributesError.hs#L24) FunctionError
 * [Kore/Builtin/Builtin.hs:784](https://github.com/kframework/kore/tree/master/kore/src/Kore/Builtin/Builtin.hs#L784) FunctionImplementation
-* [Kore/Proof/Functional.hs:58](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/Functional.hs#L58) FunctionProof
 * [Kore/Step/PatternAttributesError.hs:35](https://github.com/kframework/kore/tree/master/kore/src/Kore/Step/PatternAttributesError.hs#L35) FunctionalError
-* [Kore/Proof/Functional.hs:32](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/Functional.hs#L32) FunctionalProof
 * [Kore/Predicate/Predicate.hs:84](https://github.com/kframework/kore/tree/master/kore/src/Kore/Predicate/Predicate.hs#L84) GenericPredicate
 * [Kore/Step/Simplification/Exists.hs:305](https://github.com/kframework/kore/tree/master/kore/src/Kore/Step/Simplification/Exists.hs#L305) Global
 * [Kore/IndexedModule/Resolvers.hs:114](https://github.com/kframework/kore/tree/master/kore/src/Kore/IndexedModule/Resolvers.hs#L114) HeadType
@@ -111,9 +108,7 @@ We have not reached an agreement on a new name for the following, but we agree t
 * [Kore/Domain/Builtin.hs:70](https://github.com/kframework/kore/tree/master/kore/src/Kore/Domain/Builtin.hs#L70) Key
 * [Kore/Logger/Output.hs:67](https://github.com/kframework/kore/tree/master/kore/src/Kore/Logger/Output.hs#L67) KoreLogOptions
 * [Kore/Logger/Output.hs:56](https://github.com/kframework/kore/tree/master/kore/src/Kore/Logger/Output.hs#L56) KoreLogType
-* [Kore/Proof/Proof.hs:127](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/Proof.hs#L127) LargeRule
 * Data/Limit.hs:27 Limit
-* [Kore/Proof/LineBasedProof.hs:58](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/LineBasedProof.hs#L58) LineBasedProof
 * [Kore/Attribute/Location.hs:32](https://github.com/kframework/kore/tree/master/kore/src/Kore/Attribute/Location.hs#L32) LineColumn
 * [Kore/Step/Simplification/Exists.hs:304](https://github.com/kframework/kore/tree/master/kore/src/Kore/Step/Simplification/Exists.hs#L304) Local
 * [Kore/Attribute/Location.hs:39](https://github.com/kframework/kore/tree/master/kore/src/Kore/Attribute/Location.hs#L39) Location
@@ -140,7 +135,6 @@ We have not reached an agreement on a new name for the following, but we agree t
 * [Kore/Repl/Parser.hs:26](https://github.com/kframework/kore/tree/master/kore/src/Kore/Repl/Parser.hs#L26) Parser
 * SimpleSMT.hs:259 Parser
 * [Kore/Step/PatternAttributes.hs:111](https://github.com/kframework/kore/tree/master/kore/src/Kore/Step/PatternAttributes.hs#L111) PartialPatternProof
-* [Kore/Proof/Proof.hs:116](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/Proof.hs#L116) Path
 * [Kore/ASTVerifier/PatternVerifier.hs:83](https://github.com/kframework/kore/tree/master/kore/src/Kore/ASTVerifier/PatternVerifier.hs#L83) PatternVerifier
 * [Kore/Step/Substitution.hs:61](https://github.com/kframework/kore/tree/master/kore/src/Kore/Step/Substitution.hs#L61) PredicateSubstitutionMerger
 * [Kore/Step/Substitution.hs:61](https://github.com/kframework/kore/tree/master/kore/src/Kore/Step/Substitution.hs#L61) PredicateSubstitutionMerger
@@ -151,9 +145,6 @@ We have not reached an agreement on a new name for the following, but we agree t
 * Text/IndentingPrinter.hs:23 PrinterOutput
 * [Kore/Attribute/ProductionID.hs:31](https://github.com/kframework/kore/tree/master/kore/src/Kore/Attribute/ProductionID.hs#L31) ProductionID
 * [Kore/Exec.hs:98](https://github.com/kframework/kore/tree/master/kore/src/Kore/Exec.hs#L98) Proof
-* [Kore/Proof/Proof.hs:120](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/Proof.hs#L120) Proof
-* [Kore/Proof/Proof.hs:101](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/Proof.hs#L101) Prop
-* [Kore/Proof/Proof.hs:93](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/Proof.hs#L93) PropF
 * [Kore/Step/Rule.hs:112](https://github.com/kframework/kore/tree/master/kore/src/Kore/Step/Rule.hs#L112) QualifiedAxiomPattern
 * [Kore/Repl/Data.hs:53](https://github.com/kframework/kore/tree/master/kore/src/Kore/Repl/Data.hs#L53) ReplCommand
 * [Kore/Repl/Interpreter.hs:95](https://github.com/kframework/kore/tree/master/kore/src/Kore/Repl/Interpreter.hs#L95) ReplM
@@ -209,7 +200,6 @@ We have not reached an agreement on a new name for the following, but we agree t
 * [Kore/Builtin/Builtin.hs:169](https://github.com/kframework/kore/tree/master/kore/src/Kore/Builtin/Builtin.hs#L169) SymbolVerifier
 * [Kore/Builtin/Builtin.hs:179](https://github.com/kframework/kore/tree/master/kore/src/Kore/Builtin/Builtin.hs#L179) SymbolVerifiers
 * [Kore/Variables/Target.hs:36](https://github.com/kframework/kore/tree/master/kore/src/Kore/Variables/Target.hs#L36) Target
-* [Kore/Proof/Proof.hs:78](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/Proof.hs#L78) Term
 * [Kore/Step/Simplification/AndTerms.hs:89](https://github.com/kframework/kore/tree/master/kore/src/Kore/Step/Simplification/AndTerms.hs#L89) TermSimplifier
 * [Kore/Step/Simplification/AndTerms.hs:89](https://github.com/kframework/kore/tree/master/kore/src/Kore/Step/Simplification/AndTerms.hs#L89) TermSimplifier
 * [Kore/Step/Simplification/AndTerms.hs:604](https://github.com/kframework/kore/tree/master/kore/src/Kore/Step/Simplification/AndTerms.hs#L604) TermTransformation
@@ -220,19 +210,14 @@ We have not reached an agreement on a new name for the following, but we agree t
 * [Kore/TopBottom.hs:32](https://github.com/kframework/kore/tree/master/kore/src/Kore/TopBottom.hs#L32) TopBottom
 * Data/Graph/TopologicalSort.hs:19 ToplogicalSortCycles
 * [Kore/Step/PatternAttributesError.hs:54](https://github.com/kframework/kore/tree/master/kore/src/Kore/Step/PatternAttributesError.hs#L54) TotalError
-* [Kore/Proof/Functional.hs:71](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/Functional.hs#L71) TotalProof
 * [Kore/Step/Transition.hs:50](https://github.com/kframework/kore/tree/master/kore/src/Kore/Step/Transition.hs#L50) TransitionT
 * [Kore/Step/SMT/Translate.hs:262](https://github.com/kframework/kore/tree/master/kore/src/Kore/Step/SMT/Translate.hs#L262) Translator
-* [Kore/Proof/Unification.hs:86](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/Unification.hs#L86) UnificationError
 * [Kore/Unification/Error.hs:34](https://github.com/kframework/kore/tree/master/kore/src/Kore/Unification/Error.hs#L34) UnificationError
 * [Kore/Unification/Error.hs:27](https://github.com/kframework/kore/tree/master/kore/src/Kore/Unification/Error.hs#L27) UnificationOrSubstitutionError
 * [Kore/Step/Step.hs:89](https://github.com/kframework/kore/tree/master/kore/src/Kore/Step/Step.hs#L89) UnificationProcedure
 * [Kore/Unification/Data.hs:31](https://github.com/kframework/kore/tree/master/kore/src/Kore/Unification/Data.hs#L31) UnificationProof
 * [Kore/ASTVerifier/SentenceVerifier.hs:52](https://github.com/kframework/kore/tree/master/kore/src/Kore/ASTVerifier/SentenceVerifier.hs#L52) UnparameterizedId
 * [Kore/Unparser.hs:58](https://github.com/kframework/kore/tree/master/kore/src/Kore/Unparser.hs#L58) Unparse
-* [Kore/Proof/Value.hs:74](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/Value.hs#L74) Value
-* [Kore/Proof/Value.hs:50](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/Value.hs#L50) ValueF
-* [Kore/Proof/Proof.hs:80](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/Proof.hs#L80) Var
 * [Kore/Step/SMT/Translate.hs:260](https://github.com/kframework/kore/tree/master/kore/src/Kore/Step/SMT/Translate.hs#L260) VarContext
 * [Kore/Step/Proof.hs:79](https://github.com/kframework/kore/tree/master/kore/src/Kore/Step/Proof.hs#L79) VariableRenaming
 * [Kore/IndexedModule/IndexedModule.hs:248](https://github.com/kframework/kore/tree/master/kore/src/Kore/IndexedModule/IndexedModule.hs#L248) VerifiedModule
@@ -311,9 +296,23 @@ We have not reached an agreement on a new name for the following, but we agree t
 * ~~**Remove** [Kore/AST/Sentence.hs:672](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/Sentence.hs#L672) VerifiedKoreSentenceSort~~
 * ~~**Remove** [Kore/AST/Sentence.hs:653](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/Sentence.hs#L653) VerifiedKoreSentenceSymbol~~
 * **Remove** [Kore/AST/Pure.hs:339](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/Pure.hs#L339) `VerifiedPurePattern`
+* **Remove** [Kore/Proof/Functional.hs:80](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/Functional.hs#L80) ConstructorLikeProof
+* **Remove** [Kore/Proof/Functional.hs:58](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/Functional.hs#L58) FunctionProof
+* **Remove** [Kore/Proof/Functional.hs:32](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/Functional.hs#L32) FunctionalProof
+* **Remove** [Kore/Proof/Proof.hs:127](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/Proof.hs#L127) LargeRule
+* **Remove** [Kore/Proof/LineBasedProof.hs:58](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/LineBasedProof.hs#L58) LineBasedProof
+* **Remove** [Kore/Proof/Proof.hs:116](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/Proof.hs#L116) Path
+* **Remove** [Kore/Proof/Proof.hs:120](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/Proof.hs#L120) Proof
+* **Remove** [Kore/Proof/Proof.hs:101](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/Proof.hs#L101) Prop
+* **Remove** [Kore/Proof/Proof.hs:93](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/Proof.hs#L93) PropF
+* **Remove** [Kore/Proof/Proof.hs:78](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/Proof.hs#L78) Term
+* **Remove** [Kore/Proof/Functional.hs:71](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/Functional.hs#L71) TotalProof
+* **Remove** [Kore/Proof/Unification.hs:86](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/Unification.hs#L86) UnificationError
+* **Remove** [Kore/Proof/Value.hs:74](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/Value.hs#L74) Value
+* **Remove** [Kore/Proof/Value.hs:50](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/Value.hs#L50) ValueF
+* **Remove** [Kore/Proof/Proof.hs:80](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/Proof.hs#L80) Var
 
 ## Retained
-
 
 * ~~[Kore/AST/Sentence.hs:157](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/Sentence.hs#L157) Alias~~
 * ~~[Kore/AST/Common.hs:308](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/Common.hs#L308) And~~
