@@ -296,21 +296,21 @@ We have not reached an agreement on a new name for the following, but we agree t
 * ~~**Remove** [Kore/AST/Sentence.hs:672](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/Sentence.hs#L672) VerifiedKoreSentenceSort~~
 * ~~**Remove** [Kore/AST/Sentence.hs:653](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/Sentence.hs#L653) VerifiedKoreSentenceSymbol~~
 * **Remove** [Kore/AST/Pure.hs:339](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/Pure.hs#L339) `VerifiedPurePattern`
-* **Remove** [Kore/Proof/Functional.hs:80](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/Functional.hs#L80) ConstructorLikeProof
-* **Remove** [Kore/Proof/Functional.hs:58](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/Functional.hs#L58) FunctionProof
-* **Remove** [Kore/Proof/Functional.hs:32](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/Functional.hs#L32) FunctionalProof
-* **Remove** [Kore/Proof/Proof.hs:127](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/Proof.hs#L127) LargeRule
-* **Remove** [Kore/Proof/LineBasedProof.hs:58](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/LineBasedProof.hs#L58) LineBasedProof
-* **Remove** [Kore/Proof/Proof.hs:116](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/Proof.hs#L116) Path
-* **Remove** [Kore/Proof/Proof.hs:120](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/Proof.hs#L120) Proof
-* **Remove** [Kore/Proof/Proof.hs:101](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/Proof.hs#L101) Prop
-* **Remove** [Kore/Proof/Proof.hs:93](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/Proof.hs#L93) PropF
-* **Remove** [Kore/Proof/Proof.hs:78](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/Proof.hs#L78) Term
-* **Remove** [Kore/Proof/Functional.hs:71](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/Functional.hs#L71) TotalProof
-* **Remove** [Kore/Proof/Unification.hs:86](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/Unification.hs#L86) UnificationError
+* ~~**Remove** [Kore/Proof/Functional.hs:80](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/Functional.hs#L80) ConstructorLikeProof~~
+* ~~**Remove** [Kore/Proof/Functional.hs:58](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/Functional.hs#L58) FunctionProof~~
+* ~~**Remove** [Kore/Proof/Functional.hs:32](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/Functional.hs#L32) FunctionalProof~~
+* ~~**Remove** [Kore/Proof/Proof.hs:127](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/Proof.hs#L127) LargeRule~~
+* ~~**Remove** [Kore/Proof/LineBasedProof.hs:58](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/LineBasedProof.hs#L58) LineBasedProof~~
+* ~~**Remove** [Kore/Proof/Proof.hs:116](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/Proof.hs#L116) Path~~
+* ~~**Remove** [Kore/Proof/Proof.hs:120](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/Proof.hs#L120) Proof~~
+* ~~**Remove** [Kore/Proof/Proof.hs:101](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/Proof.hs#L101) Prop~~
+* ~~**Remove** [Kore/Proof/Proof.hs:93](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/Proof.hs#L93) PropF~~
+* ~~**Remove** [Kore/Proof/Proof.hs:78](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/Proof.hs#L78) Term~~
+* ~~**Remove** [Kore/Proof/Functional.hs:71](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/Functional.hs#L71) TotalProof~~
+* ~~**Remove** [Kore/Proof/Unification.hs:86](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/Unification.hs#L86) UnificationError~~
 * **Remove** [Kore/Proof/Value.hs:74](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/Value.hs#L74) Value
 * **Remove** [Kore/Proof/Value.hs:50](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/Value.hs#L50) ValueF
-* **Remove** [Kore/Proof/Proof.hs:80](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/Proof.hs#L80) Var
+* ~~**Remove** [Kore/Proof/Proof.hs:80](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/Proof.hs#L80) Var~~
 
 ## Retained
 
