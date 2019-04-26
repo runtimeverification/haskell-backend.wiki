@@ -7,7 +7,6 @@
 The following are justified in terms of the names above:
 
 * **Rename** [Kore/AST/Pure.hs:331](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/Pure.hs#L331) ConcretePurePattern following plan for `PurePattern`
-* **Rename** [Kore/Step/Pattern.hs:71](https://github.com/kframework/kore/tree/master/kore/src/Kore/Step/Pattern.hs#L71) ConcreteStepPattern following plan for `StepPattern`
 * **Rename** [Kore/AST/Common.hs:1141](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/Common.hs#L1141) `Pattern` to `PatternF` (Rationale: This is the "base functor" of the pattern types, and base functors are traditionally named this way.)
 * **Rename** [Kore/Step/Representation/Predicated.hs:54](https://github.com/kframework/kore/tree/master/kore/src/Kore/Step/Representation/Predicated.hs#L54) `Predicated` to `Conditional` (Rationale: Following the renaming of `PredicateSubstitution` above.)
 * **Rename** [Kore/Annotation/Valid.hs:31](https://github.com/kframework/kore/tree/master/kore/src/Kore/Annotation/Valid.hs#L31) `Valid` to `Kore.Attribute.Pattern.Pattern` (Rationale: Import qualified as `Attribute.Pattern`; these are attributes of patterns.)
@@ -20,6 +19,7 @@ The following are justified in terms of the names above:
 * **Rename** [Kore/AST/Sentence.hs:847](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/Sentence.hs#L847) `VerifiedPureSentenceImport` to `VerifiedSentenceImport`
 * **Rename** [Kore/AST/Sentence.hs:860](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/Sentence.hs#L860) `VerifiedPureSentenceSort` to `VerifiedSentenceSort`
 * **Rename** [Kore/AST/Sentence.hs:834](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/Sentence.hs#L834) `VerifiedPureSentenceSymbol` to `VerifiedSentenceSymbol`
+* **Rename** [Kore/Step/Simplification/Data.hs:306](https://github.com/kframework/kore/tree/master/kore/src/Kore/Step/Simplification/Data.hs#L306) `StepPatternSimplifier` to `TermSimplifier`
 
 We have not reached an agreement on a new name for the following, but we agree they should be renamed:
 
@@ -185,7 +185,6 @@ We have not reached an agreement on a new name for the following, but we agree t
 * [Kore/Builtin/Builtin.hs:159](https://github.com/kframework/kore/tree/master/kore/src/Kore/Builtin/Builtin.hs#L159) SortVerifier
 * [Kore/AST/Common.hs:214](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/Common.hs#L214) SortedVariable
 * [Kore/Step/Error.hs:26](https://github.com/kframework/kore/tree/master/kore/src/Kore/Step/Error.hs#L26) StepError
-* [Kore/Step/Simplification/Data.hs:306](https://github.com/kframework/kore/tree/master/kore/src/Kore/Step/Simplification/Data.hs#L306) StepPatternSimplifier
 * [Kore/Step/Proof.hs:34](https://github.com/kframework/kore/tree/master/kore/src/Kore/Step/Proof.hs#L34) StepProof
 * [Kore/Step/Proof.hs:60](https://github.com/kframework/kore/tree/master/kore/src/Kore/Step/Proof.hs#L60) StepProofAtom
 * [Kore/Repl/Interpreter.hs:573](https://github.com/kframework/kore/tree/master/kore/src/Kore/Repl/Interpreter.hs#L573) StepResult
@@ -311,6 +310,7 @@ We have not reached an agreement on a new name for the following, but we agree t
 * **Remove** [Kore/Proof/Value.hs:74](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/Value.hs#L74) Value
 * **Remove** [Kore/Proof/Value.hs:50](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/Value.hs#L50) ValueF
 * ~~**Remove** [Kore/Proof/Proof.hs:80](https://github.com/kframework/kore/tree/master/kore/src/Kore/Proof/Proof.hs#L80) Var~~
+~~* **Rename** [Kore/Step/Pattern.hs:71](https://github.com/kframework/kore/tree/master/kore/src/Kore/Step/Pattern.hs#L71) ConcreteStepPattern following plan for `StepPattern`~~
 
 ## Retained
 
