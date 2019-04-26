@@ -3,6 +3,7 @@
 * **Rename** [Kore/AST/Pure.hs:92](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/Pure.hs#L92) `PurePattern` to `Step.TermLike` and `Parser.Pattern` (Rationale: The parser and stepper operate on different representations of a Kore pattern, and the `ASTVerifier` takes one into the other. Using separate pattern types lets each domain change independently.)
 * **Rename** [Kore/Step/Pattern.hs:66](https://github.com/kframework/kore/tree/master/kore/src/Kore/Step/Pattern.hs#L66) `StepPattern` to `Step.TermLike` (Rationale: It is usually a term, or something like a term. We should be able to use it unqualified in the `Step` tree because it is the only term-like type used there.)
 * **Rename** [Kore/Step/Representation/ExpandedPattern.hs:64](https://github.com/kframework/kore/tree/master/kore/src/Kore/Step/Representation/ExpandedPattern.hs#L64) `ExpandedPattern` to `Step.Pattern` (Rationale: It is the primary type of pattern used in program execution. We should be able to use it unqualified in `Step` because it is *the* pattern type.)
+* **Rename** [Kore/Step/Representation/PredicateSubstitution.hs:37](https://github.com/kframework/kore/tree/master/kore/src/Kore/Step/Representation/PredicateSubstitution.hs#L37) `PredicateSubstitution` to `Predicate`, following the logic of `ExpandedPattern`
 
 The following are justified in terms of the names above:
 
@@ -20,10 +21,6 @@ The following are justified in terms of the names above:
 * **Rename** [Kore/AST/Sentence.hs:860](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/Sentence.hs#L860) `VerifiedPureSentenceSort` to `VerifiedSentenceSort`
 * **Rename** [Kore/AST/Sentence.hs:834](https://github.com/kframework/kore/tree/master/kore/src/Kore/AST/Sentence.hs#L834) `VerifiedPureSentenceSymbol` to `VerifiedSentenceSymbol`
 * **Rename** [Kore/Step/Simplification/Data.hs:306](https://github.com/kframework/kore/tree/master/kore/src/Kore/Step/Simplification/Data.hs#L306) `StepPatternSimplifier` to `TermSimplifier`
-
-We have not reached an agreement on a new name for the following, but we agree they should be renamed:
-
-* [Kore/Step/Representation/PredicateSubstitution.hs:37](https://github.com/kframework/kore/tree/master/kore/src/Kore/Step/Representation/PredicateSubstitution.hs#L37) `PredicateSubstitution`
 
 ## Unclassified
 
