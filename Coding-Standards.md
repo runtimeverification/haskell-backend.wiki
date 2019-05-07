@@ -1,11 +1,3 @@
-## Tools
-
-Kore is built with [Stack][stack] using packages from LTS Haskell.
-
-For help **getting started** with Haskell, see the [Haskell Language][haskell-lang] website.
-
-To find **documentation and packages**, see the [Stackage][stackage] website.
-
 ## Code style
 
 This style guide has Johan Tibell’s style guide as a base, with some changes, some of which can be found in the Cardano and Serokell styles.
