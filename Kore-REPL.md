@@ -50,7 +50,7 @@ Command line arguments for when running `kore-repl` directly (as above):
 * `--run-mode` or `-r`: flag to run in run-mode; if you omit this argument you will run the `repl` in interactive mode
 * `--repl-script`: path to the script
 
-So, in order to run using in run-mode:
+So, in order to run using in run-mode using `script.krepl` found in the current directory:
 ```bash
 $ /path/to/kore-repl path/to/vdefinition.kore --module VERIFICATION --prove /path/to/spec.kore --spec-module SPEC-NAME --repl-script script.krepl --run-mode
 ```
