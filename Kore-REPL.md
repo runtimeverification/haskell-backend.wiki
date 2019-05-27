@@ -44,11 +44,16 @@ You can interrupt the `repl` while it is evaluating steps in order to stop long-
 
 ## Repl scripts
 
-The `repl` can execute commands from a file. When supplying a repl script file as a command line argument, the `repl` can be run in two modes: interactive (default) or run-mode. After a script is executed in interactive mode you should be taken to the `repl` prompt. Running a script in run-mode will just output the status of the proof after executing the script. You can also load scripts while inside the `repl` by using the `load` command.
+The `repl` can execute commands from a file. When supplying a repl script file as a command line argument, the `repl` can be run in two modes: interactive (default) or run-mode. After a script is executed in interactive mode you will be taken to the `repl` prompt. Running a script in run-mode will output the status of the proof after executing the script and exit. You can also load scripts while inside the `repl` by using the `load` command.
 
 Command line arguments for when running `kore-repl` directly (as above):
 * `--run-mode` or `-r`: flag to run in run-mode; if you omit this argument you will run the `repl` in interactive mode
 * `--repl-script`: path to the script
+
+So, in order to run using in run-mode:
+```bash
+$ /path/to/kore-repl path/to/vdefinition.kore --module VERIFICATION --prove /path/to/spec.kore --spec-module SPEC-NAME --repl-script script.krepl --run-mode
+```
 
 Exit codes for run-mode:
 * `exit code 0`: successful execution and proof was completed
