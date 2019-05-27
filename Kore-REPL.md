@@ -41,3 +41,16 @@ Note you will have to manually compile to `kore` to obtain `vdefinition.kore` an
 ## Interrupting
 
 You can interrupt the `repl` while it is evaluating steps in order to stop long-running/infinite loops by pressing `Ctrl-C`. Please note that this not work if you run the repl through `kprove`. See above for how to run `kore-repl` directly.
+
+## Repl scripts
+
+The `repl` can execute commands from a file. When supplying a repl script file as a command line argument, the `repl` can be run in two modes: interactive (default) or run-mode. After a script is executed in interactive mode you should be taken to the `repl` prompt. Running a script in run-mode will just output the status of the proof after executing the script. You can also load scripts while inside the `repl` by using the `load` command.
+
+Command line arguments for when running `kore-repl` directly (as above):
+* `--run-mode` or `-r`: flag to run in run-mode; if you omit this argument you will run the `repl` in interactive mode
+* `--repl-script`: path to the script
+
+Exit codes for run-mode:
+* `exit code 0`: successful execution and proof was completed
+* `exit code 1`: error during execution
+* `exit code 2`: successful execution but proof was not finished 
