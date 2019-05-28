@@ -52,7 +52,7 @@ Command line arguments for when running `kore-repl` directly (as above):
 
 So, in order to run in run-mode using `script.krepl` found in the current directory:
 ```bash
-$ /path/to/kore-repl path/to/vdefinition.kore --module VERIFICATION --prove /path/to/spec.kore --spec-module SPEC-NAME --repl-script script.krepl --run-mode
+$ /path/to/kore-repl path/to/vdefinition.kore --module VERIFICATION --prove /path/to/spec.kore --spec-module SPEC-NAME --repl-script script.kscript --run-mode
 ```
 
 Exit codes for run-mode:
