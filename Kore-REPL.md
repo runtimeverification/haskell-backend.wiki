@@ -50,7 +50,7 @@ Command line arguments for when running `kore-repl` directly (as above):
 * `--run-mode` or `-r`: flag to run in run-mode; if you omit this argument you will run the `repl` in interactive mode
 * `--repl-script`: path to the script
 
-So, in order to run in run-mode using `script.krepl` found in the current directory:
+So, in order to run in run-mode using `script.kscript` found in the current directory:
 ```bash
 $ /path/to/kore-repl path/to/vdefinition.kore --module VERIFICATION --prove /path/to/spec.kore --spec-module SPEC-NAME --repl-script script.kscript --run-mode
 ```
@@ -58,4 +58,10 @@ $ /path/to/kore-repl path/to/vdefinition.kore --module VERIFICATION --prove /pat
 Exit codes for run-mode:
 * `exit code 0`: successful execution and proof was completed
 * `exit code 1`: error during execution
-* `exit code 2`: successful execution but proof was not finished 
+* `exit code 2`: successful execution but proof was not finished
+
+## K output
+
+The `repl` has some commands which output patterns. By default, these patterns are written in KORE, but can be transformed to K by using the commands defined in `kore/dist/kast.kscript`. You can manually load the script using `load` after starting the `repl`, or execute the script at the beginning by supplying it as a command line argument (see the section above for further details).
+
+The commands which output K have similar names to their KORE outputting counterparts, e.g. `konfig` instead of `config` or `ktry` instead of `try`. See the `kast.kscript` for the full list of K commands.
