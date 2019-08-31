@@ -45,6 +45,8 @@ It is often more useful for debugging performance,
 but it requires extra tools.
 There is also a performance penalty.
 
+**NOTE**: Presently, Kore profiling requires to checkout changes in [#904](https://github.com/kframework/kore/pull/904).
+
 Build the backend with event logging enabled:
 
 ```.sh
