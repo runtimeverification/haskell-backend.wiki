@@ -51,7 +51,8 @@ Build the backend with event logging enabled:
 stack build --ghc-options '-eventlog' --copy-bins
 ```
 
-Again, the executables will be copied to `.build/kore/bin`,
+Again, the executables will be copied to `$KORE/.build/kore/bin`
+(where kframework/kore is checked out to $KORE),
 which you should put on your `PATH`.
 Use the `GHCRTS` environment variable to set flags for the GHC runtime system,
 for example,
@@ -67,8 +68,8 @@ As above, use `timeout -s INT` to set a time-out if desired.
 ```.sh
 git clone https://github.com/well-typed/ghc-events-analyze
 cd ghc-events-analyze
-# Requires the cabal-install tool and GHC 8.2.2
-cabal v2-install ghc-events-analyze
+# Requires the cabal-install tool.
+cabal v2-install ghc-events-analyze --installdir=$KORE/.build/kore/bin
 ```
 
 Running `ghc-events-analyze kore-exec.eventlog` produces
