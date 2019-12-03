@@ -45,12 +45,10 @@ It is often more useful for debugging performance,
 but it requires extra tools.
 There is also a performance penalty.
 
-**NOTE**: Presently, Kore profiling requires to checkout changes in [#904](https://github.com/kframework/kore/pull/904).
-
 Build the backend with event logging enabled:
 
 ```.sh
-stack build --ghc-options "-eventlog -debug" --copy-bins
+stack build --ghc-options '-eventlog' --copy-bins
 ```
 
 Again, the executables will be copied to `.build/kore/bin`,
@@ -59,7 +57,7 @@ Use the `GHCRTS` environment variable to set flags for the GHC runtime system,
 for example,
 
 ```.sh
-# Run krun with event logging
+# Run krun with event logging. Also works with kprove.
 env GHCRTS='-lu' krun ...
 ```
 
