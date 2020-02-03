@@ -462,6 +462,7 @@ of
 
 Imports should be grouped in the following order:
 
+1. Imported prelude (`Prelude` or `Prelude.Kore`)
 1. Imports from third-party testing libraries
 1. Imports from the standard library and other third-party libraries
 1. Imports from the local library
