@@ -778,6 +778,34 @@ The following language extensions may be enabled on a per-module basis:
 - `PolyKinds`
 - `TemplateHaskell`
 
+### From
+
+Use the class `From` to define (total) conversions between types.
+For example,
+
+```.hs
+instance From String Text where
+    from = Text.pack
+```
+
+Instances should be homomorphisms preserving some structure of the input.
+If the preserved structure is not obvious, please document it.
+
+Always use at least one type application or annotation with `from`.
+*Rationale*: The signature of `from` is very generic and it is difficult to tell how it is being used when its type is inferred.
+The following examples are all acceptable:
+
+```.hs
+-- acceptable: both types are explicit and adjacent to 'from'
+toText :: String -> Text
+toText = from
+
+-- acceptable: uses type application
+someFunction =
+    let toText = from @String
+    in _
+```
+
 ## Pull requests
 
 The history of a pull request should tell a reasonable story, rather than recording an exact history.
