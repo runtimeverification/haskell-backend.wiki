@@ -65,6 +65,6 @@ Exit codes for run-mode:
 The `repl` has some commands which output patterns. By default, these patterns are written in KORE, but can be transformed to K by using the commands defined in `kore/dist/kast.kscript`. You can manually load the script using `load` after starting the `repl`, or execute the script at the beginning by supplying it as a command line argument (see the section above for further details).
 
 The commands which output K have similar names to their KORE outputting counterparts, e.g. `konfig` instead of `config` or `ktry` instead of `try`. Some can be suffixed with `-n`, `-d` or `-nd` for specifying the argument, the directory or both, respectively.
-    `kcliam`, `konfig` and `krule` don't require the argument for their counterparts; can be suffixed with `-n`, `-d` or `-nd`
-    `kaxiom`, `ktry` and  `ktryf` require the argument for their counterparts; can be suffixed with `-d`
+* `kcliam`, `konfig` and `krule` don't require the argument for their counterparts; can be suffixed with `-n`, `-d` or `-nd`
+* `kaxiom`, `ktry` and  `ktryf` require the argument for their counterparts; can be suffixed with `-d`
 See the `kast.kscript` for the full list of K commands.
