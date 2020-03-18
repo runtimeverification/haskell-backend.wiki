@@ -67,4 +67,5 @@ The `repl` has some commands which output patterns. By default, these patterns a
 The commands which output K have similar names to their KORE outputting counterparts, e.g. `konfig` instead of `config` or `ktry` instead of `try`. Some can be suffixed with `-n`, `-d` or `-nd` for specifying the argument, the directory or both, respectively.
 * `kcliam`, `konfig` and `krule` don't require the argument for their counterparts; can be suffixed with `-n`, `-d` or `-nd`
 * `kaxiom`, `ktry` and  `ktryf` require the argument for their counterparts; can be suffixed with `-d`
+
 See the `kast.kscript` for the full list of K commands.
