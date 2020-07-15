@@ -1,3 +1,41 @@
+# Kore profiling
+
+Kore profiling produces a report of time spent in various stages of execution at the Kore level.
+Run the backend with the `-l` RTS option:
+
+```.sh
+env GHCRTS='-l' kprove ...
+```
+
+This option will produce a file named `kore-exec.eventlog` in the current directory.
+Use the `-ol` RTS option to change the output filename:
+
+```.sh
+env GHCRTS='-l -olsome-other-name.eventlog' kprove ...
+```
+
+The eventlog file must be digested with `kore-prof` to produce a profile:
+
+```.sh
+kore-prof kore-exec.eventlog >kore-exec.json
+```
+
+The resulting profile is suitable for [speedscope](https://www.speedscope.app/).
+If the profile is very large, speedscope may be slow.
+We can filter the profile entries with `--matching` and `--not-matching`:
+
+```.sh
+# Show only entries containing the string ":transit",
+# i.e. top-level transitions in the proof.
+kore-prof kore-exec.eventlog --matching ':transit' >kore-exec.json
+
+# Hide entries containing the string "computeValidJump".
+kore-prof kore-exec.eventlog --not-matching 'computeValidJump' >kore-exec.json
+```
+
+In practice, speedscope can handle profiles up to several hundred megabytes
+if there are no deep recursive function calls.
+
 # Haskell profiling
 
 Haskell profiling produces a report of time and allocation in Haskell functions.
@@ -37,41 +75,3 @@ The report is useful on its own, but there are some tools available to present d
 
 - [profiteur](https://github.com/jaspervdj/profiteur): Browser-based interactive viewer
 - [profiterole](https://github.com/ndmitchell/profiterole): Different tabular summaries
-
-# Kore profiling
-
-Kore profiling produces a report of time spent in Kore functions.
-It is often more useful for debugging performance,
-but it requires extra tools.
-There is also a performance penalty.
-
-Build the backend with event logging enabled:
-
-```.sh
-stack build --ghc-options '-eventlog' --copy-bins
-```
-
-Again, the executables will be copied to `$KORE/.build/kore/bin`
-(where kframework/kore is checked out to $KORE),
-which you should put on your `PATH`.
-Use the `GHCRTS` environment variable to set flags for the GHC runtime system,
-for example,
-
-```.sh
-# Run krun with event logging. Also works with kprove.
-env GHCRTS='-lu' krun ...
-```
-
-As above, use `timeout -s INT` to set a time-out if desired.
-[ghc-events-analyze](https://github.com/well-typed/ghc-events-analyze) will be required to analyze the result:
-
-```.sh
-git clone https://github.com/well-typed/ghc-events-analyze
-cd ghc-events-analyze
-# Requires the cabal-install tool.
-cabal v2-install ghc-events-analyze --installdir=$KORE/.build/kore/bin
-```
-
-Running `ghc-events-analyze kore-exec.eventlog` produces
-a textual summary of time spent in different Kore functions
-and a graphical report (SVG) showing at any time which Kore functions were evaluating.
