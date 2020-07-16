@@ -60,3 +60,9 @@ There are other types of logging available in `kore-repl`:
     DebugApplyEquation: log equation application successes
     DebugUnification: 
 ```
+
+For example, to debugging the SMT queries:
+
+```
+> log [DebugSolverSend,DebugSolverRecv,DebugEvaluateCondition] file /tmp/log.txt
+```
