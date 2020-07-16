@@ -34,7 +34,7 @@ In `kore-repl`, one can obtain the information for a specific step.
 > step ...                                                    # go to a specific step
 > log [DebugApplyEquation,DebugAttemptEquation] file log.txt  # enable logging
 > step                                                        # execute a single step with logging
-> log []                                                      # disable logging
+> log [] stderr                                               # disable logging
 > step ...                                                    # execute further without logging
 ```
 
