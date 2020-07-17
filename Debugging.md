@@ -66,3 +66,11 @@ For example, to debugging the SMT queries:
 ```
 > log [DebugSolverSend,DebugSolverRecv,DebugEvaluateCondition] file /tmp/log.txt
 ```
+
+Another option:
+
+The `--solver-transcript` flag of `kore-exec` will log all queries sent to the solver.
+For `kprove`:
+```
+KORE_EXEC_OPTS="--solver-transcript kore-exec.smt2" kprove ...
+```
