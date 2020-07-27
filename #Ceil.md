@@ -22,6 +22,8 @@ Total functions are usually given the attribute `functional`, which implies a ru
 (3')  #Ceil( σ(φ₁, φ₂, ...) ) #Equals #Ceil( φ₁ ) #And #Ceil( φ₂ ) #And ...  // σ is a total symbol
 ```
 
+Constructors are generally `functional`.
+
 Matching Logic element variables are singular (matching exactly one value),
 so unifying a variable `X` with a term `foo()` introduces a condition `#Ceil( foo() )`.
 If this happens when unifying the left-hand side of a rule with the configuration,
