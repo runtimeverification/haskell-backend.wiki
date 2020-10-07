@@ -2,7 +2,7 @@
 
 This is a list of resources (readings, talks, etc.) for Kore developers.
 
-## Haskell features
+## Language features
 
 - [`TypeApplications`](https://blog.sumtypeofway.com/posts/fluent-polymorphism-type-applications.html)
 
@@ -15,6 +15,13 @@ This is a list of resources (readings, talks, etc.) for Kore developers.
 - [Recursion Schemes, Part 4½: Better Living Through Base Functors](https://blog.sumtypeofway.com/posts/recursion-schemes-part-4-point-5.html)
 - [Recursion Schemes, Part V: Hello, Hylomorphisms](https://blog.sumtypeofway.com/posts/recursion-schemes-part-5.html)
 - [Recursion Schemes, Part VI: Comonads, Composition, and Generality](https://blog.sumtypeofway.com/posts/recursion-schemes-part-6.html)
+
+## Monad transformers
+
+- [Reader and Writer Monads (Part 4)](https://mmhaskell.com/monads/reader-writer)
+- [State Monad (Part 5)](https://mmhaskell.com/monads/state)
+- [Monad Transformers (Part 6)](https://mmhaskell.com/monads/transformers)
+- [Monad Laws (Part 7)](https://mmhaskell.com/monads/laws)
 
 ## Testing
 
