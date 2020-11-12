@@ -2,6 +2,11 @@
 
 This is a list of resources (readings, talks, etc.) for Kore developers.
 
+## K Framework
+
+Kore developers should work through the [K Framework tutorial](http://kdocumentation.org/k-distribution/tutorial/) for a high-level view of the project's goals.
+Developers need a basic understanding of this material to understand users' needs.
+
 ## Language features
 
 - [`TypeApplications`](https://blog.sumtypeofway.com/posts/fluent-polymorphism-type-applications.html)
