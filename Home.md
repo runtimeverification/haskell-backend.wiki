@@ -1,10 +1,16 @@
-Welcome to the Kore wiki!
-
-Kore is built with [Stack](https://haskellstack.org) using packages from LTS Haskell.
-
-For help **getting started** with Haskell, see the [Haskell Language](https://haskell.fpcomplete.com/learn) website.
+For help **getting started** with Haskell, see the [Haskell](https://www.haskell.org/documentation/) website.
 
 To find **documentation and packages**, see the [Stackage](https://www.stackage.org) website.
+
+Please see the [Coding Standards](/kframework/kore/wiki/Coding-Standards).
+
+### Stack
+
+#### Installation
+
+Install [Stack](https://docs.haskellstack.org/en/stable/README/).
+
+#### Options
 
 These Stack options may be useful to Kore developers:
 
@@ -23,4 +29,10 @@ build:
   library-profiling: true
 ```
 
-Please see the [Coding Standards](/kframework/kore/wiki/Coding-Standards)
+### Cabal
+
+#### Installation
+
+1. Install [`ghcup`](https://www.haskell.org/ghcup/).
+2. Install GHC: run `ghcup ghc 8.10.1`.
+3. Install Cabal: run `ghcup cabal 3.2`.
