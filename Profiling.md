@@ -44,16 +44,21 @@ The report is very detailed, but sometimes it is _too_ detailed to be useful.
 Haskell profiling does not require extra tools.
 
 These instructions require you to build the backend separately from the K frontend.
-Clone [kframework/kore](https://github.com/kframework/kore) and build with profiling:
+Clone [kframework/kore](https://github.com/kframework/kore) and build with profiling.
+For best results, we recommend building the backend with Cabal:
 
 ```.sh
-stack build --profile --copy-bins
+cabal v2-configure --enable-profiling -f-threaded
+cabal v2-build all
+cabal v2-exec -- bash  # Replace 'bash' with your preferred shell.
 ```
 
-The profiling-enabled executables will be copied to `.build/kore/bin`,
-which you should put on your `PATH`.
-Use the `GHCRTS` environment variable to set flags for the GHC runtime system,
-for example,
+This will configure the backend with profiling enabled, build the backend tools, and drop you into a shell where `PATH` points to those tools.
+At this point, you can change directories and run any commands as you normally would.
+The settings will persist until you exit the shell, at which time you will be returned to your original shell.
+If you need to make changes to the backend code, run the "build" and "exec" commands again.
+
+Use the `GHCRTS` environment variable to set flags for the GHC runtime system, for example,
 
 ```.sh
 # Run krun with detailed profiling
