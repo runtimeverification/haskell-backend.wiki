@@ -63,3 +63,8 @@ We can still construct our ill-conceived expression:
 `(give (Modulus 3) eqMod) 1 ((give (Modulus 5) addMod) 2 2)`
 but we are unlikely to do so accidentally
 because we are not specifying the `Modulus` at every call site.
+
+We can go further, and actually rule out the problematic expression,
+by introducing a phantom type parameter to `Modulus` and a `newtype` wrapper around `Integer`.
+However, this goes beyond merely demonstrating the use of `Given`,
+so we leave it as an exercise for the reader.
