@@ -11,7 +11,11 @@ Developers need a basic understanding of this material to understand users' need
 
 - [`TypeApplications`](https://blog.sumtypeofway.com/posts/fluent-polymorphism-type-applications.html)
 
-## Recursion schemes
+## Techniques
+
+- [[Reflection]]
+
+### Recursion schemes
 
 - [An Introduction to Recursion Schemes](https://blog.sumtypeofway.com/posts/introduction-to-recursion-schemes.html)
 - [Recursion Schemes, Part II: A Mob of Morphisms](https://blog.sumtypeofway.com/posts/recursion-schemes-part-2.html)
@@ -21,7 +25,7 @@ Developers need a basic understanding of this material to understand users' need
 - [Recursion Schemes, Part V: Hello, Hylomorphisms](https://blog.sumtypeofway.com/posts/recursion-schemes-part-5.html)
 - [Recursion Schemes, Part VI: Comonads, Composition, and Generality](https://blog.sumtypeofway.com/posts/recursion-schemes-part-6.html)
 
-## Monad transformers
+### Monad transformers
 
 - [Reader and Writer Monads (Part 4)](https://mmhaskell.com/monads/reader-writer)
 - [State Monad (Part 5)](https://mmhaskell.com/monads/state)
