@@ -2,6 +2,15 @@
 
 This is a list of resources (readings, talks, etc.) for Kore developers.
 
+## General
+
+Kore developers should have a solid working knowledge of modern Haskell.
+
+- [Haskell Study Plan](https://github.com/soupi/haskell-study-plan).
+  "This guide is an opinionated list of resources for learning Haskell. It is aimed at more experienced programmers that would like a denser Haskell tutorial."
+- [What I Wish I Knew When Learning Haskell](http://dev.stephendiehl.com/hask).
+  "This is a guide for working software engineers who have an interest in Haskell but don’t know Haskell yet. ... If you are a Python or Java software engineer with no Haskell experience, this is the executive summary of Haskell theory and practice for you."
+
 ## K Framework
 
 Kore developers should work through the [K Framework tutorial](http://kdocumentation.org/k-distribution/tutorial/) for a high-level view of the project's goals.
