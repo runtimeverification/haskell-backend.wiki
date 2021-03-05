@@ -41,7 +41,7 @@ if there are no deep recursive function calls.
 Haskell profiling produces a report of time and allocation in Haskell functions.
 There is a performance penalty; expect the profiled program to run 3x longer.
 The report is very detailed, but sometimes it is _too_ detailed to be useful.
-Haskell profiling does not require extra tools.
+No extra tools are required to get some basic performance reports but for more extensive profiling tasks, we recommend the use of speedscope, which we detail below:
 
 These instructions require you to build the backend separately from the K frontend.
 Clone [kframework/kore](https://github.com/kframework/kore) and build with profiling.
@@ -61,22 +61,31 @@ If you need to make changes to the backend code, run the "build" and "exec" comm
 Use the `GHCRTS` environment variable to set flags for the GHC runtime system, for example,
 
 ```.sh
-# Run krun with detailed profiling
-env GHCRTS='-P' krun ...
+# Run krun with detailed profiling and dump eventlog
+env GHCRTS='-p -l-au' krun ...
 ```
+
+The above command will produce in the current directory a report of the completed execution with the extension `.eventlog`. In order to view this report on speedscope, it needs to be converted to a supported format. To do this, make sure that `hs-speedscope` is installed (installable via `sudo apt-get install hs-speedscope`) and run
+```
+hs-speedscope kore-exec.eventlog
+```
+where `kore-exec.eventlog` is the generated report. This will produce a new file with the extension `.eventlog.json` that can be directly inspected in the browser when pasted into [speedscope.app](https://www.speedscope.app/).
+
 
 Remember that `krun` will look in its own installation directory for `kore-exec` before it looks on `PATH`,
 so your K frontend build should not include the Haskell backend.
-The profiling report will be written to the file `kore-exec.prof`;
+
+
+Besides the `.eventlog` report, the command also produces a profile in the form of a file `kore-exec.prof`;
 the report will be overwritten by subsequent runs.
 You can use the `timeout` command to limit run time,
 but send the `INT` signal so that the GHC RTS has time to write the report before it exits:
 
 ```.sh
-timeout -s INT 10m env GHCRTS='-P' krun ...
+timeout -s INT 10m env GHCRTS='-p -l-au' krun ...
 ```
 
-The report is useful on its own, but there are some tools available to present different views:
+The `.prof` profile can be investigated using the following tools:
 
 - [profiteur](https://github.com/jaspervdj/profiteur): Browser-based interactive viewer
 - [profiterole](https://github.com/ndmitchell/profiterole): Different tabular summaries
