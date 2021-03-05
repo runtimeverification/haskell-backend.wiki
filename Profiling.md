@@ -69,7 +69,7 @@ The above command will produce in the current directory a report of the complete
 ```
 hs-speedscope kore-exec.eventlog
 ```
-where `kore-exec.eventlog` is the generated report. This will produce a new file with the extension `.eventlog.json` that can be directly inspected in the browser when pasted into [speedscope.app](https://www.speedscope.app/).
+where `kore-exec.eventlog` is the generated report. This will produce a new file with the extension `.eventlog.json` that can be directly inspected in the browser when pasted into [speedscope](https://www.speedscope.app/).
 
 
 Remember that `krun` will look in its own installation directory for `kore-exec` before it looks on `PATH`,
@@ -77,9 +77,9 @@ so your K frontend build should not include the Haskell backend.
 
 
 Besides the `.eventlog` report, the command also produces a profile in the form of a file `kore-exec.prof`;
-the report will be overwritten by subsequent runs.
+the report and profile will be overwritten by subsequent runs.
 You can use the `timeout` command to limit run time,
-but send the `INT` signal so that the GHC RTS has time to write the report before it exits:
+but send the `INT` signal so that the GHC RTS has time to write the profile before it exits:
 
 ```.sh
 timeout -s INT 10m env GHCRTS='-p -l-au' krun ...
