@@ -1,18 +1,18 @@
-## Formatting
-
 We use [Fourmolu](https://github.com/parsonsmatt/fourmolu) and [EditorConfig](https://editorconfig.org/) to enforce style.
 If you do not format your code before you open a pull request,
 it will be formatted for you automatically.
 
+**Line length** 
 Lines of code usually should not exceed 80 columns.
 In exceptional circumstances, lines may be as long as 100 columns.
-_Rationale_: A limit is needed so that developers can reasonably work on two units side-by-side.
+A limit is needed so that developers can reasonably work on two units side-by-side.
 The 80 column limit is a common figure that affords most developers ample space.
 If a block of code is difficult to fit within that limit,
 it should probably be refactored anyway.
 
-No whitespace at the end of a line because it messes up code navigation. As an example, one may press the ‘end’ key to go to the end of a line. Without whitespace, the destination is predictable, so one can directly start typing after that. With spaces, one first has to check where the cursor, then navigate to the semantic end-of-line and start typing.
+Whitespace is not allowed at the end of lines.
 
+**Pragmas**
 Put top-level pragmas immediately following the relevant declaration:
 
 ```.hs
@@ -21,12 +21,17 @@ id x = x
 {-# INLINE id #-}
 ```
 
+**Imports**
 Import declarations are sorted alphabetically.
 Imports are _not_ grouped because this interferes with tools that manage them automatically.
 
+**CamelCase**
 Use CamelCase names, except in the test suite where prefixes (e.g. `test_`) have a special meaning.
 
-Do not use prefixes on exported names to replace namespaces unless that helps readability. Even then, consider using a separate import with an appropriate alias. As an example, ‘delay’ below is a generic name, which may be harder to understand locally, so you should provide some local disambiguation.
+**Names**
+Do not use prefixes on exported names to replace namespaces unless that helps readability.
+Even then, consider using a separate import with an appropriate alias. 
+As an example, ‘delay’ below is a generic name, which may be harder to understand locally, so you should provide some local disambiguation.
 
 ```.hs
 -- BAD:
@@ -52,7 +57,10 @@ f NetworkConfig { delay } = delay
 
 However, be mindful of the fact that a generic name like `delay` is harder to understand without context.
 
-For readability reasons, don't capitalize all letters when using an abbreviation. For example, write `HttpServer` instead of `HTTPServer`. *Exception*: Two letter abbreviations which are the entire name, e.g. `IO`. Prefer using full names instead of abbreviations when the abbreviation is not obvious.
+For readability reasons, don't capitalize all letters when using an abbreviation. 
+For example, write `HttpServer` instead of `HTTPServer`,
+except two letter abbreviations which are the entire name (e.g. `IO`).
+Prefer using full names instead of abbreviations when the abbreviation is not obvious.
 
 Don't use short names like `n`, `sk`, `f` unless their meaning is clear from context (function name, types, other variables, etc.).
 
