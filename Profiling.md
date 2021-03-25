@@ -67,7 +67,7 @@ Use the `GHCRTS` environment variable to set flags for the GHC runtime system, f
 env GHCRTS='-p -l-au' krun ...
 ```
 
-The above command will produce in the current directory a report of the completed execution with the extension `.eventlog`. In order to view this report on speedscope, it needs to be converted to a supported format. To do this, make sure that [hs-speedscope](https://github.com/mpickering/hs-speedscope) is installed (installable via `cabal update && cabal install exe:hs-speedscope`) and run
+The above command will produce in the current directory a report of the completed execution with the extension `.eventlog`. In order to view this report on speedscope, it needs to be converted to a supported format. To do this, make sure that [hs-speedscope](https://github.com/mpickering/hs-speedscope) is installed (installable via `cabal update && cabal install hs-speedscope`) and run
 ```
 hs-speedscope kore-exec.eventlog
 ```
