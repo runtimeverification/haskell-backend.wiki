@@ -38,6 +38,8 @@ if there are no deep recursive function calls.
 
 # Haskell profiling
 
+Before anything else, make sure that you use `ghcup` to install GHC 8.10.x.
+
 Haskell profiling produces a report of time and allocation in Haskell functions.
 There is a performance penalty; expect the profiled program to run 3x longer.
 The report is very detailed, but sometimes it is _too_ detailed to be useful.
