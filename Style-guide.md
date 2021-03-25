@@ -1,8 +1,11 @@
+## Formatting
+
 We use [Fourmolu](https://github.com/parsonsmatt/fourmolu) and [EditorConfig](https://editorconfig.org/) to enforce style.
 If you do not format your code before you open a pull request,
 it will be formatted for you automatically.
 
-**Line length** 
+#### Line length
+
 Lines of code usually should not exceed 80 columns.
 In exceptional circumstances, lines may be as long as 100 columns.
 A limit is needed so that developers can reasonably work on two units side-by-side.
@@ -12,7 +15,10 @@ it should probably be refactored anyway.
 
 Whitespace is not allowed at the end of lines.
 
-**Pragmas**
+## Declarations
+
+#### Pragmas
+
 Put top-level pragmas immediately following the relevant declaration:
 
 ```.hs
@@ -21,14 +27,27 @@ id x = x
 {-# INLINE id #-}
 ```
 
-**Imports**
+#### Imports
+
 Import declarations are sorted alphabetically.
 Imports are _not_ grouped because this interferes with tools that manage them automatically.
 
-**CamelCase**
+Prefer qualified imports for terms, except between closely related modules.
+Prefer unqualified imports for types, except to disambiguate between similar names.
+
+## Names
+
+#### CamelCase
+
 Use CamelCase names, except in the test suite where prefixes (e.g. `test_`) have a special meaning.
 
-**Names**
+Don't capitalize all letters when using an abbreviation. 
+For example, write `HttpServer` instead of `HTTPServer`,
+except two letter abbreviations which are the entire name (e.g. `IO`).
+Prefer using full names instead of abbreviations when the abbreviation is not obvious.
+
+#### Prefixes
+
 Do not use prefixes on exported names to replace namespaces unless that helps readability.
 Even then, consider using a separate import with an appropriate alias. 
 As an example, ‘delay’ below is a generic name, which may be harder to understand locally, so you should provide some local disambiguation.
@@ -57,36 +76,40 @@ f NetworkConfig { delay } = delay
 
 However, be mindful of the fact that a generic name like `delay` is harder to understand without context.
 
-For readability reasons, don't capitalize all letters when using an abbreviation. 
-For example, write `HttpServer` instead of `HTTPServer`,
-except two letter abbreviations which are the entire name (e.g. `IO`).
-Prefer using full names instead of abbreviations when the abbreviation is not obvious.
+#### Short names
 
-Don't use short names like `n`, `sk`, `f` unless their meaning is clear from context (function name, types, other variables, etc.).
+Don't use short names like `n`, `sk`, `f` unless their meaning is clear from context (function name, types, other variables, etc.),
+or unless they are so abstract that it is difficult to be more precise.
 
-### Modules
+#### Modules
 
 Use singular when naming modules e.g. use `Data.Map` and `Data.ByteString.Internal` instead of `Data.Maps` and `Data.ByteString.Internals`.
 
 Put test cases and helpers for a module in a module with the corresponding name under the `Test` module hierarchy, i.e. put tests for a module `Data.Foo` in `Test.Data.Foo`.
 
-### Records
+#### Constructors
 
-If `data` type has only one constructor then this data type name should be same as constructor name (also applies to `newtype`).
+If data type has only one constructor then this data type name should be same as constructor name:
 
 ```.hs
 data User = User Int String
 ```
 
-Field name for newtype should start with either `get` or `un` followed by type name. For wrappers with monadic semantic it should start with `run`.
+#### `newtype`
+
+As above, the constructor of a `newtype` should be named the same as the type.
+
+Field name for newtype should start with either `get` or `un` followed by type name.
+For wrappers with monadic semantics it should start with `run`.
 
 ```.hs
 newtype Coin = Coin { getCoin :: Int }
 ```
 
-There are two options available for field names inside record data types, both are allowed:
+#### Record fields
 
-1. Use the `DuplicateRecordFields` extension to allow for duplicate field names and do not use unqualified field names as getters.
+Use the `DuplicateRecordFields` extension to allow for duplicate field names and do not use unqualified field names.
+
 ```.hs
 data NetworkConfig = NetworkConfig
     { delay :: Microsecond
@@ -103,40 +126,23 @@ f NetworkConfig { delay = specificName } = specificName
 import {- not necessarily qualified -} SomeModule as NetworkConfig (NetworkConfig(..))
 f nc = NetworkConfig.delay nc  -- allowed: named import
 ```
-1. Prefix field names with the full type name, in which case you’re allowed to use them as getters. *Deprecated*: This should be used only when interacting with existing code.
-```.hs
-data NetworkConfig = NetworkConfig
-    { networkConfigDelay :: Microsecond
-    , networkConfigPort  :: Word
-    }
 
-f nc = (networkConfigDelay nc)  -- allowed, but deprecated
-```
+## Tests
 
-## Test coverage
+Practice test-driven development:
+every change to the code should be preceded by a failing test.
 
-New features should include appropriate test coverage.
-Significant changes to existing features should maintain or improve test coverage.
-
-User-facing messages should have a test case.
+Write a test case for every user-facing message.
 
 ## Documentation
 
-### Semantics
+Write complete sentences with correct capitalization and punctuation.
 
-All changes to Kore must be documented in [The Semantics of K][semantics].
+#### Top-level declaration
 
-### API
-
-#### Punctuation
-
-Write proper sentences; start with a capital letter and use proper punctuation.
-
-#### Top-Level Definitions
-
-Comment every top-level function--particularly exported functions--with Haddock syntax, including arguments when not fully obvious.
-Also provide a type signature for exported top-level functions (preferably, for all functions).
-Comment every exported data type.
+Write documentation for every top-level declaration (function, class, or type).
+Describe the fields and constructors of every data type.
+Write an explicit type signature for every top-level function and describe the arguments.
 
 #### Functions
 
@@ -177,7 +183,7 @@ data Record = Record
 
 #### End-of-line Comments
 
-Separate end-of-line comments from the code using 2 spaces. Prefer aligning comments for data type definitions. Some examples:
+Separate end-of-line comments from the code using 2 spaces.
 
 ```.hs
 data Parser = Parser
@@ -192,66 +198,21 @@ foo n = salt * 32 + 9
 
 #### Links
 
-Use in-line links economically. You are encouraged to add links for API names. It is not necessary to add links for all API names in a Haddock comment. We therefore recommend adding a link to an API name if:
+Use in-line links economically.
+You are encouraged to add links for API names.
+It is not necessary to add links for all API names in a Haddock comment.
+We therefore recommend adding a link to an API name if:
+
 - The user might actually want to click on it for more information (in your judgment), and
 - Only for the first occurrence of each API name in the comment (don't bother repeating a link)
 
 ## Writing code
 
-### Laziness
-
-By default, use strict data types and lazy functions.
-
-#### Data types
-
-Constructor fields should be strict, unless there's an explicit reason to make them lazy (for example, recursive data types). When using non-strict fields, you should try to use product types instead of record types. This avoids many common pitfalls caused by too much laziness and reduces the number of brain cycles the programmer has to spend thinking about evaluation order.
-
-```.hs
--- Good
-data Point = Point
-    { pointX :: !Double  -- ^ X coordinate
-    , pointY :: !Double  -- ^ Y coordinate
-    }
-
--- Bad
-data Point = Point
-    { pointX :: Double  -- ^ X coordinate
-    , pointY :: Double  -- ^ Y coordinate
-    }
-```
-
-Additionally, unpacking simple fields often improves performance and reduces memory usage:
-
-```.hs
-data Point = Point
-    { pointX :: {-# UNPACK #-} !Double  -- ^ X coordinate
-    , pointY :: {-# UNPACK #-} !Double  -- ^ Y coordinate
-    }
-```
-
-As an alternative to the `UNPACK` pragma, you can put
-```.hs
-{-# OPTIONS_GHC -funbox-strict-fields #-}
-```
-at the top of the file. Including this flag in the file itself instead of e.g. in the Cabal file is preferable as the optimization will be applied even if someone compiles the file using other means (i.e. the optimization is attached to the source code it belongs to).
-
-Note that `-funbox-strict-fields` applies to all strict fields, not just small fields (e.g. `Double` or `Int`). Use `NOUNPACK` to selectively opt-out for the unpacking enabled by `-funbox-strict-fields`.
-
-### Functions
-
-Have function arguments be lazy unless you explicitly need them to be strict.
-
-The most common case when you need strict function arguments is in recursion with an accumulator:
-
-```.hs
-mysum :: [Int] -> Int
-mysum = go 0
-  where
-    go !acc []    = acc
-    go acc (x:xs) = go (acc + x) xs
-```
+By default, use the `Strict` language feature.
+Don't use lazy fields or bindings unless the benefit can be demonstrated with a profiling report.
 
 ### Point-free style
+
 Avoid over-using point-free style. For example, this is hard to read:
 
 ```.hs
