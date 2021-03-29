@@ -248,49 +248,9 @@ data Add = Add Exp Exp
 data Div = Div Exp Exp
 ```
 
-### `LANGUAGE` extensions
+### Language extensions
 
-Write each LANGUAGE pragma on its own line, sort them alphabetically and align by max width among them:
-
-```.hs
-{-# LANGUAGE FlexibleContexts #-}
-{-# LANGUAGE Rank2Types       #-}
-{-# LANGUAGE TemplateHaskell  #-}
-```
-
-The following language extensions are enabled project-wide by default:
-
-- `BangPatterns`
-- `ConstraintKinds`
-- `DataKinds`
-- `DeriveDataTypeable`
-- `DeriveFoldable`
-- `DeriveFunctor`
-- `DeriveGeneric`
-- `DeriveTraversable`
-- `DuplicateRecordFields`
-- `ExistentialQuantification`
-- `FlexibleContexts`
-- `FlexibleInstances`
-- `FunctionalDependencies`
-- `GADTs`
-- `GeneralizedNewtypeDeriving`
-- `InstanceSigs`
-- `KindSignatures`
-- `LambdaCase`
-- `MonoLocalBinds`
-- `MultiParamTypeClasses`
-- `NamedFieldPuns`
-- `OverloadedStrings`
-- `PatternSynonyms`
-- `RankNTypes`
-- `ScopedTypeVariables`
-- `StandaloneDeriving`
-- `TypeApplications`
-- `TypeFamilies`
-- `TypeSynonymInstances`
-- `UndecidableInstances`
-- `ViewPatterns`
+The [package description](https://github.com/kframework/kore/blob/master/kore/package.yaml) lists many extensions that are enabled throughout the project.
 
 The following language extensions may be enabled on a per-module basis:
 
@@ -339,7 +299,7 @@ The `--fixup` option to `git commit` is useful for automatically squashing bugs.
 A bug may be preserved in the pull request history if it is especially tricky or demonstrates a problem in other code or tools;
 in this case the resolution must be rebased to immediately follow the commit that introduced the bug.
 
-Pull requests will be rebased onto master before merged (not fast-forwarded) into master.
+Pull requests will be squashed and merged after approval.
 
 Every pull request will be reviewed by another member before merging.
 The reviewer will use the review checklist in the pull request template to evaluate the pull request.
