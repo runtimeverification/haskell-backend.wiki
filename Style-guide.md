@@ -50,57 +50,43 @@ Rationale:
 Rule of thumb: Write the abbreviation if you would _say_ it (for example: HTTP, XML, JSON, HTML) but write the full word otherwise.
 
 **Don't capitalize all letters when using an abbreviation**, except two-letter abbreviations which are the entire name (e.g. `IO`).<br/>
-For example, write `HttpServer` instead of `HTTPServer`,
+For example, write `HttpServer` instead of `HTTPServer`.<br/>
+Rationale: It is important to preserve word boundaries in CamelCase so that the eye can find them easily.
 
 **Do not use prefixes on names to replace namespaces.**<br/>
-Instead, use a qualified import.
+Instead, use a qualified import.<br/>
+Rationale:
+1. Names do not need to be qualified in their native context. If the prefix is part of the name, it cannot be omitted.
+2. The eye first goes to the beginning of the name, 2-3 characters past the word boundary. If this part of the name is unique, then the name can usually be read in one glance. If the first part of the name is a common prefix shared by many identifiers, it may take multiple eye movements to read the name.
 
 **Do not use short names,** like `n`, `sk`, and `f`, unless they are so abstract that it is difficult to be more precise.
 
 #### Modules
 
-Use singular when naming modules e.g. use `Data.Map` and `Data.ByteString.Internal` instead of `Data.Maps` and `Data.ByteString.Internals`.
+**Module names are singular,** for example `Data.Map` not `Data.Maps`.
 
-Put test cases and helpers for a module in a module with the corresponding name under the `Test` module hierarchy, i.e. put tests for a module `Data.Foo` in `Test.Data.Foo`.
+**Name test modules after the module they test.**<br/>
+For example, the tests for a module `Foo.Bar` should be in the module `Test.Foo.Bar`.
 
-#### Constructors
+#### Types
 
-If data type has only one constructor then this data type name should be same as constructor name:
+When a data type has only one constructor, **the name of the constructor should be the same as the type**.<br/>
+For example,
 
 ```.hs
 data User = User Int String
 ```
 
-#### `newtype`
+Likewise, **the constructor of a `newtype` should have the same name as the type**.
 
-As above, the constructor of a `newtype` should be named the same as the type.
-
-Field name for newtype should start with either `get` or `un` followed by type name.
-For wrappers with monadic semantics it should start with `run`.
-
-```.hs
-newtype Coin = Coin { getCoin :: Int }
-```
+The name of a `newtype` field should be `unNewtype`, where `Newtype` is the name of the type.<br/>
+For `newtype`s of monads, the prefix should be `run`.
 
 #### Record fields
 
-Use the `DuplicateRecordFields` extension to allow for duplicate field names and do not use unqualified field names.
+**Do not prefix record field names,** but rely on `DuplicateRecordFields` and `NamedFieldPuns` to disambiguate.
 
-```.hs
-data NetworkConfig = NetworkConfig
-    { delay :: Microsecond
-    , port  :: Word
-    }
-
-f nc = delay nc -- not allowed
-f NetworkConfig { delay } = delay  -- NamedFieldPuns: better
-
--- verbose, but also good
-f NetworkConfig { delay = specificName } = specificName 
-
--- In case of ambiguity, to replace the prefixes below:
-import {- not necessarily qualified -} SomeModule as NetworkConfig (NetworkConfig(..))
-f nc = NetworkConfig.delay nc  -- allowed: named import
+**Do not use record selector functions** with unqualified names.
 ```
 
 ## Tests
@@ -116,7 +102,7 @@ Write complete sentences with correct capitalization and punctuation.
 
 #### Top-level declaration
 
-Write documentation for every top-level declaration (function, class, or type).
+**Write documentation for every top-level declaration (function, class, or type).**<br/>
 Describe the fields and constructors of every data type.
 Write an explicit type signature for every top-level function and describe the arguments.
 
@@ -126,9 +112,13 @@ Write an explicit type signature for every top-level function and describe the a
 -- | Send a message on a socket.  The socket must be in a connected
 -- state.  Returns the number of bytes sent.  Applications are
 -- responsible for ensuring that all data has been sent.
-send :: Socket      -- ^ Connected socket
-     -> ByteString  -- ^ Data to send
-     -> IO Int      -- ^ Bytes sent
+send ::
+    -- | Connected socket
+    Socket ->
+    -- | Data to send
+    ByteString ->
+    -- | Returns number of bytes sent
+    IO Int
 ```
 
 For functions the documentation should give enough information to apply the function without looking at the function's definition.
