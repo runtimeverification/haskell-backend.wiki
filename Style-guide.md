@@ -173,8 +173,13 @@ We therefore recommend adding a link to an API name if:
 
 ## Writing code
 
-By default, use the `Strict` language feature.
-Don't use lazy fields or bindings unless the benefit can be demonstrated with a profiling report.
+### Strictness
+
+The `Strict` language feature is enabled by default.
+Don't use lazy fields or bindings unless the benefit can be demonstrated with a profiling report.<br/>
+Rationale:
+1. There will always be programs that are too strict or too lazy. The profiling tools for too-strict programs are better than those for too-lazy programs, so we choose to be biased toward writing too-strict programs.
+2. Strict bindings preserve the strictness semantics of types, but lazy bindings do not: a strict binding of a lazy type is lazy, but a lazy binding of a strict type is not strict.
 
 ### Point-free style
 
