@@ -1,25 +1,25 @@
 ## Formatting
 
 We use [Fourmolu](https://github.com/parsonsmatt/fourmolu) and [EditorConfig](https://editorconfig.org/) to enforce style.
-If you do not format your code before you open a pull request,
-it will be formatted for you automatically.
+Pull requests will be formatted automatically,
+but your editor should be configured to apply the formatters when a file is saved.
 
 #### Line length
 
-Lines of code usually should not exceed 80 columns.
-In exceptional circumstances, lines may be as long as 100 columns.
-A limit is needed so that developers can reasonably work on two units side-by-side.
-The 80 column limit is a common figure that affords most developers ample space.
-If a block of code is difficult to fit within that limit,
-it should probably be refactored anyway.
+**Lines should be no longer than 80 characters.**
+In exceptional circumstances, lines may be as long as 100 characters. <br/>
+Rationale:
+1. 80 characters is short enough to display two files side-by-side on two screens.
+2. Research in human vision indicates that 45-75 characters long is the optimal range for lines of text. Every line break interrupts reading as they eyes search for the beginning of the next line. When the lines are too short, the interruptions are too frequent. When the lines are too long, the interruptions are less frequent but have longer duration. In either case, the reader expends more effort to read the same text.
+3. Source code is highly structured text. Long lines tend to obscure the structure by discouraging the use of the vertical dimension. Using vertical structure allows similar items to be spatially close.
 
-Whitespace is not allowed at the end of lines.
+**Whitespace is not allowed at the end of lines.**
 
 ## Declarations
 
 #### Pragmas
 
-Put top-level pragmas immediately following the relevant declaration:
+**Top-level pragmas immediately follow the corresponding definition.**
 
 ```.hs
 id :: a -> a
@@ -29,57 +29,33 @@ id x = x
 
 #### Imports
 
-Import declarations are sorted alphabetically.
-Imports are _not_ grouped because this interferes with tools that manage them automatically.
+**Sort import declarations alphabetically.** <br/>
+**Do not separate import declarations into groups.** <br/>
+Rationale: Grouping import declarations interferes with tools that manage them automatically.
 
-Prefer qualified imports for terms, except between closely related modules.
-Prefer unqualified imports for types, except to disambiguate between similar names.
+**Prefer qualified imports for terms**, except between closely related modules.
+
+**Prefer unqualified imports for types**, except to disambiguate between similar names.
 
 ## Names
 
-#### CamelCase
+**Use CamelCase for names**, except in the test suite where prefixes (e.g. `test_`) have a special meaning.
 
-Use CamelCase names, except in the test suite where prefixes (e.g. `test_`) have a special meaning.
+**Names should be expressive and brief.**<br/>
+Rationale:
+1. Good names are no replacement for good documentation, but an expressive name can help recall the documentation.
+2. Names up to 10-12 characters long can be read with a single glance. Longer names take multiple eye movements to read.
 
-Don't capitalize all letters when using an abbreviation. 
+**Use full words instead of abbreviations**, unless the abbreviation is much more common than the full word.<br/>
+Rule of thumb: Write the abbreviation if you would _say_ it (for example: HTTP, XML, JSON, HTML) but write the full word otherwise.
+
+**Don't capitalize all letters when using an abbreviation**, except two-letter abbreviations which are the entire name (e.g. `IO`).<br/>
 For example, write `HttpServer` instead of `HTTPServer`,
-except two letter abbreviations which are the entire name (e.g. `IO`).
-Prefer using full names instead of abbreviations when the abbreviation is not obvious.
 
-#### Prefixes
+**Do not use prefixes on names to replace namespaces.**<br/>
+Instead, use a qualified import.
 
-Do not use prefixes on exported names to replace namespaces unless that helps readability.
-Even then, consider using a separate import with an appropriate alias. 
-As an example, ‘delay’ below is a generic name, which may be harder to understand locally, so you should provide some local disambiguation.
-
-```.hs
--- BAD:
-import SomeModule
-f nc = NetworkConfig.delay nc
-
--- BAD:
-import SomeModule
-f NetworkConfig {..} = delay
-
--- BAD:
-import SomeModule as Something
-f nc = Something.delay nc
-
--- GOOD (separate import for the struct):
-import SomeModule as NetworkConfig (NetworkConfig(..))
-f nc = NetworkConfig.delay nc
-
--- GOOD:
-import SomeModule
-f NetworkConfig { delay } = delay
-```
-
-However, be mindful of the fact that a generic name like `delay` is harder to understand without context.
-
-#### Short names
-
-Don't use short names like `n`, `sk`, `f` unless their meaning is clear from context (function name, types, other variables, etc.),
-or unless they are so abstract that it is difficult to be more precise.
+**Do not use short names,** like `n`, `sk`, and `f`, unless they are so abstract that it is difficult to be more precise.
 
 #### Modules
 
