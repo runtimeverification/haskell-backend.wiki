@@ -87,7 +87,6 @@ For `newtype`s of monads, the prefix should be `run`.
 **Do not prefix record field names,** but rely on `DuplicateRecordFields` and `NamedFieldPuns` to disambiguate.
 
 **Do not use record selector functions** with unqualified names.
-```
 
 ## Tests
 
