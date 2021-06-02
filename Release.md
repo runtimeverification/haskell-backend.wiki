@@ -38,4 +38,12 @@ git push -u upstream kore-0.47.0.0
 You should not push the branch to a fork because the GitHub Actions to update the Nix files will only run on the main repository.
 
 7. Open a new pull request.
-8. After the tests pass and the pull request is updated by GitHub Actions, ...
+8. After the tests pass and the pull request is updated by GitHub Actions, pull the changes and push an empty commit:
+
+``` sh
+git pull
+git commit --allow-empty -m 'Trigger workflows'
+git push
+```
+
+This is required because GitHub Actions modified the pull request automatically, but only _manual_ commits are allowed to trigger the tests (for safety).
