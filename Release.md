@@ -47,3 +47,6 @@ git push
 ```
 
 This is required because GitHub Actions modified the pull request automatically, but only _manual_ commits are allowed to trigger the tests (for safety).
+
+9. Squash and merge. (Get a review if you don't have admin access.) Delete the default extended commit description because it's only noise.
+10. Immediately go to the main repository page on GitHub and create a new release. Give the tag `vW.X.Y.Z` and title the release `kore-W.X.Y.Z`.
