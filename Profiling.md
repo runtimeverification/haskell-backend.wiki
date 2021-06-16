@@ -22,7 +22,7 @@ kore-prof kore-exec.eventlog >kore-exec.json
 
 The resulting profile is suitable for [speedscope](https://www.speedscope.app/).
 If the profile is very large, speedscope may be slow.
-We can filter the profile entries with `--matching` and `--not-matching`:
+We can filter the profile entries with `--matching`, `--not-matching` and `--not-matching-children`:
 
 ```.sh
 # Show only entries containing the string ":transit",
@@ -31,6 +31,9 @@ kore-prof kore-exec.eventlog --matching ':transit' >kore-exec.json
 
 # Hide entries containing the string "computeValidJump".
 kore-prof kore-exec.eventlog --not-matching 'computeValidJump' >kore-exec.json
+
+# Hide the children of entries containing the string "computeValidJump".
+kore-prof kore-exec.eventlog --not-matching-children 'computeValidJump' >kore-exec.json
 ```
 
 In practice, speedscope can handle profiles up to several hundred megabytes
