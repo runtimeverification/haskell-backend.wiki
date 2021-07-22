@@ -7,7 +7,7 @@ make -C "test/issue-2700" test
 
 ### Unit and property tests
 
-Run unit tests that match an `awk` pattern:
+Run unit tests that match [an `awk` pattern](https://github.com/UnkindPartition/tasty#patterns):
 ```
 stack test --test-arguments "-p \"\$0 ~ /Matcher/ && \$(NF-1) ~ /Set/\""
 ```
