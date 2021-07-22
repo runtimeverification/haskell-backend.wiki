@@ -15,4 +15,4 @@ Here we run  test that has `Matcher` in its module name (`$0`) and `Set` in its
 test group (`$(NF -1)`). `NF` stands for Number of Fields, i.e. `$NF` is the last 
 field in the test table, which is the test name from the source file.
 
-Add a `-l` in before the last double quotation mark to list the tests without running them.
+Add a `-l` before the last double quotation mark to list the tests without running them.
