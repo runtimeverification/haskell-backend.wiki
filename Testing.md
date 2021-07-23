@@ -9,7 +9,7 @@ make -C "test/issue-2700" test
 
 Run unit tests that match [an `awk` pattern](https://github.com/UnkindPartition/tasty#patterns):
 ```
-stack test --test-arguments '-p "$(NF-1) ~ /Set/ && $NF ~ /matches/ "'
+stack test --test-arguments '--pattern "$(NF-1) ~ /Set/ && $NF ~ /matches/ "'
 ```
 Here we run  test that has `Matcher` in its module name (`$0`) and `Set` in its 
 test group (`$(NF -1)`). `NF` stands for Number of Fields, i.e. `$NF` is the last 
