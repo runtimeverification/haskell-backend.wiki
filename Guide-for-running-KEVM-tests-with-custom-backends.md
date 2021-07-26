@@ -1,3 +1,5 @@
+## Running Only One Proof With no Options to the Backend
+
 1. Clone the [KEVM semantics repo](https://github.com/kframework/evm-semantics) but don't follow the build instructions there.
 2. `cd` into your clone of KEVM and do the following:
 ```bash
@@ -6,7 +8,7 @@ make deps SKIP_HASKELL=true
 make build -j4
 ```
 
-Additionally, make sure your custom backend's executables are on your `PATH`. If your build of the backend is older than https://github.com/kframework/kore/commit/04dd2a2f7662dfb6f27d31190d7046e78e2b0291, you will also have to re-build it with the GHC option `-eventlog`.
+Additionally, make sure your custom backend's executables are on your `PATH`. If your build of the backend is older than `04dd2a2` (Build with -eventlog by default, Jun 15 2021), you will also have to re-build it with the GHC option `-eventlog`.
 
 3. (Optional) Open the primary Makefile in a text editor. Change the variables `TEST_CONCRETE_BACKEND` and `TEST_SYMBOLIC_BACKEND` to have the value `haskell` like so:
 ```
@@ -22,9 +24,13 @@ TEST_SYMBOLIC_BACKEND := haskell
 7. Copy the `kevm` command that make outputs. Run this command and add `--profile`. You can also add `--profile-timeout <timeout-spec>` and `--kore-prof-args "..."` to control timeouts and `kore-prof`. This will output an eventlog and a `kore-prof`'d `.json` file in the same directory as the proof's spec.
 8. If you see any error at any point about not being able to find one of the executables above, your backend executables aren't on your `PATH`. Run  `export PATH=$PATH:path/to/kore/.build/kore/bin` replacing `path/to/kore` by the path to your custom clone of the repo. Remember that this will add the right executables to `PATH` for this terminal session only.
 
+## Multiple Proofs
+
 If you want to run a whole suite, you can modify the Makefile's `kevm` invocations to add the `--profile` option.
 
-Be aware that `kevm`'s `--haskell-backend-command` option will mess with the profiling options passed to the backend. If you need to pass options to the backend, you'll probably be better off not using `kevm`'s `--profile` options. To do this:
+## Passing Options to the Backend
+
+Be aware that `kevm`'s `--haskell-backend-command` option will mess with the profiling options passed to the backend. If you need to pass options to the backend, you'll probably be better off not using `kevm`'s `--profile` option(s). To do this:
 
 1. Run `env GHCRTS='-p -l-au' make  target`. This will output an eventlog in the current working directory (I think, so if you do this, please confirm and then update this page).
 2. Use `kore-prof` on that eventlog as needed.
