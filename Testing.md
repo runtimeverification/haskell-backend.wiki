@@ -1,9 +1,13 @@
 ### Kore's integration tests
 
+To run all integration tests, run `make test` in the `test/` directory.
+
 To execute integration tests only from one subfolder of `test/`, run from project root:
 ```
 make -C "test/issue-2700" test
 ```
+
+To accept new output as correct for a test, `cd` into its subdirectory, delete the golden file, and `make` with the golden file's name as the target.
 
 ### Unit and property tests
 
