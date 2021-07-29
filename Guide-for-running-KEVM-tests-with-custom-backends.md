@@ -36,6 +36,6 @@ If you want to run a whole suite, you can modify the Makefile's `kevm` invocatio
 
 Be aware that the `--haskell-backend-command` option will mess with the profiling options passed to the backend by `kevm`. If you need to pass options to the backend, you'll probably be better off not using `kevm`'s `--profile` option(s). To do this:
 
-1. Run `env GHCRTS='-p -l-au' make  target`. This will output an eventlog in the current working directory (I think, so if you do this, please confirm and then update this page).
+1. Run `env GHCRTS='-l' make  target`. This will output an eventlog in the current working directory (I think, so if you do this, please confirm and then update this page).
 2. Use `kore-prof` on that eventlog as needed.
 3. You may want to set that target to only one single test at a time (followed by a manual save of the eventlog/prof produced) rather than an entire test-suite as that might give back eventlogs/profiles that are mashed together.
