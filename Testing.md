@@ -25,3 +25,13 @@ One can also do the same with `cabal`:
 ```
 cabal run kore-test -- --pattern '$(NF-1) ~ /Set/ && $NF ~ /matches/'
 ```
+
+### Modifying the regression tests
+
+1. Modify [generate-regression-tests.sh](https://github.com/kframework/kore/blob/master/scripts/generate-regression-tests.sh), adding or modifying regression tests under `generate-evm()` and `generate-wasm()` as necessary.
+
+2. Run the now modified `generate-regression-tests.sh` on your machine.
+
+3. In the `test` directory, run `make golden`.
+
+4. Commit the changes you've made to the script, all updated test files, and all updated golden files to your branch.
