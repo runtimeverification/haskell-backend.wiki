@@ -2,7 +2,7 @@ For help **getting started** with Haskell, see the [Haskell](https://www.haskell
 
 To find **documentation and packages**, see the [Stackage](https://www.stackage.org) website.
 
-Please see the [Coding Standards](/kframework/kore/wiki/Coding-Standards).
+Please see the [Style guide](/kframework/kore/wiki/Style-guide).
 
 ### Stack
 
