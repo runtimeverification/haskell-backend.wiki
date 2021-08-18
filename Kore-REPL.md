@@ -109,28 +109,8 @@ Names added via **a)** can be used as-is. Note that names which match indexing s
 
 Names added via **b)** need to be prefixed with the module name followed by dot, e.g. IMP.myName
 
-### Available entry types:
-- `DebugSolverSend`: log commands sent to SMT solver
-- `DebugSolverRecv`: log responses received from SMT solver
-- `DebugProofState`: log proof state
-- `DebugAppliedRewriteRules`: log applied rewrite rules
-- `DebugSubstitutionSimplifier` log non-\bottom results when normalizing unification solutions
-- `ErrorBottomTotalFunction`: errors raised when a total function is undefined
-- `ErrorDecidePredicateUnknown`: errors raised when the solver cannot decide satisfiability of a formula
-- `WarnFunctionWithoutEvaluators`: warn when encountering a function with no definition
-- `WarnSymbolSMTRepresentation`: warn when a symbol cannot be translated for the SMT solver, despite being given an explicit translation
-- `WarnStuckProofState`: distinguish the ways a proof can become stuck
-- `DebugEvaluateCondition`: log every predicate evaluated by the SMT solver
-- `ErrorException`: log internal errors
-- `ErrorRewriteLoop`
-- `LogMessage`
-- `InfoAttemptUnification`: log unification attempts
-- `InfoReachability`: log reachability proof steps
-- `ErrorRewritesInstantiation`: log rewrite instantiation errors
-- `DebugAttemptEquation`: log equation application attempts
-- `DebugApplyEquation`: log equation application successes
-- `DebugUnification`
-
+### Available log entry types
+Run `kore-repl --help` and refer to the `--log-entries` option for an up-to-date list of available log entry types and descriptions.
 
 ## Interrupting
 
