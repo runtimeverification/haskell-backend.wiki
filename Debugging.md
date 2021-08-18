@@ -13,7 +13,7 @@ There are three options available in `kore-exec` to debug equations:
 - `--debug-equation EQUATION-IDENTIFIER` <br/>
   Enables both `--debug-apply-equation` and `--debug-attempt-equation`,
   so that every equation attempt and every applied equation is logged.
-  This is the option we will use most often.
+  This is the option used most often.
 
 An `EQUATION-IDENTIFIER` is one of the following:
 
@@ -38,39 +38,18 @@ In `kore-repl`, one can obtain the information for a specific step.
 > step ...                                                    # execute further without logging
 ```
 
-There are other types of logging available in `kore-repl`:
-```
-    DebugSolverSend: log commands sent to SMT solver
-    DebugSolverRecv: log responses received from SMT solver
-    DebugProofState: log proof state
-    DebugAppliedRewriteRules: log applied rewrite rules
-    DebugSubstitutionSimplifier: log non-\bottom results when normalizing unification solutions
-    WarnBottomTotalFunction: warn when a total function is undefined
-    WarnDecidePredicateUnknown: warn when the solver cannot decide satisfiability of a formula
-    WarnFunctionWithoutEvaluators: warn when encountering a function with no definition
-    WarnSymbolSMTRepresentation: warn when a symbol cannot be translated for the SMT solver, despite being given an explicit translation
-    DebugEvaluateCondition: log every predicate evaluated by the SMT solver
-    ErrorException: log internal errors
-    ErrorRewriteLoop: 
-    LogMessage: 
-    InfoAttemptUnification: log unification attempts
-    InfoReachability: log reachability proof steps
-    ErrorRewritesInstantiation: log rewrite instantiation errors
-    DebugAttemptEquation: log equation application attempts
-    DebugApplyEquation: log equation application successes
-    DebugUnification: 
-```
+There are other types of logging available in `kore-repl`. To see available log entries, run `kore-repl --help` and reference the `--log-entries` option. 
 
-For example, to debugging the SMT queries:
+For example, to debug the SMT queries:
 
 ```
 > log [DebugSolverSend,DebugSolverRecv,DebugEvaluateCondition] file /tmp/log.txt
 ```
 
-Another option:
+The `--solver-transcript` flag of `kore-exec` will also log all queries sent to the solver.
 
-The `--solver-transcript` flag of `kore-exec` will log all queries sent to the solver.
-For `kprove`:
+Likewise, for `kprove`:
 ```
 KORE_EXEC_OPTS="--solver-transcript kore-exec.smt2" kprove ...
 ```
+`kore-repl` supports both `standard` and `oneline` log formats. For example, `--log-format=oneline` can help reduce log size and make the logs more palatable for quick debugging.
