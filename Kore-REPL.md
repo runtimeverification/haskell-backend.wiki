@@ -79,9 +79,7 @@ Note you will have to manually compile to `kore` to obtain `vdefinition.kore` an
 | -------                                | ---------                                                          |
 | `<command> > file`                     | prints the output of `'command'` to `file`                         |
 | `<command> >> file`                    | appends the output of `'command'` to `file`                        |
-| `<command> \| external script`         | pipes command to external script and prints the result in the repl |
-| `<command> \| external script > file`  | pipes and then redirects the output of the piped command to a file |
-| `<command> \| external script >> file` | pipes and then appends the output of the piped command to a file   |
+| `<command> \| external script`         | pipes command to external script and prints the result in the repl; can be redirected using `>` or `>>` |
 
 ### Explanations:
 **(\*)** If an edge is labeled as Simpl/RD it means that either the target node
