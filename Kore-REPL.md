@@ -9,17 +9,17 @@ $ git clone https://github.com/kframework/kore.git
 $ cd kore/
 $ make kore-repl
 ```
-Be sure to add `path/to/kore/.build/kore/bin` to your PATH.
+This will install the `kore-repl` executable to `path/to/kore/.build/kore/bin` so be sure to add `path/to/kore/.build/kore/bin` to your PATH.
 
-Tip: replace `make kore-repl` with `make kore` above to build `kore-exec`, `kore-repl`, and `kore-parser` executables.
+Tip: replace `make kore-repl` with `make all` above to build all executables including `kore-exec`, `kore-repl`, and `kore-parser`.
 
-Install the [K frontend](https://github.com/kframework/k). Note, we skip building the Haskell backend with `-Dhaskell.backend.skip` because we already built Kore:
+Install the [K frontend](https://github.com/kframework/k). Note, we skip building the Haskell backend with `-Dhaskell.backend.skip` because we already built Kore above.
 ```bash
 $ git clone https://github.com/kframework/k.git
 $ cd k/
 $ mvn package -Dhaskell.backend.skip
 ```
-Be sure to add `path/to/k/k-distribution/target/release/k/bin` to your PATH.
+This will install the K frontend executables to `path/to/k/k-distribution/target/release/k/bin` so be sure to add `path/to/k/k-distribution/target/release/k/bin` to your PATH.
 
 In order to see the execution graph (the `graph` command), you will need [`graphviz`](https://graphviz.org/) installed (and `dot` available in your path). This option currently only works on Linux. E.g. on Ubuntu:
 ```bash
@@ -44,6 +44,16 @@ Alternatively, use `make -C` to run the REPL from the [`test`](https://github.co
 ```bash
 $ make -C all-path/00-basic/00-no-rules distinct-spec.k.repl
 ```
+
+Looking under the `make` hood, the Makefile first `kompile`s the definition then uses `kprove` to start the repl:
+```bash
+$ kompile --backend haskell -d . path.k
+$ kprove --haskell-backend-command /path/to/kore/.build/kore/bin/kore-repl -d . -m VERIFICATION distinct-spec.k
+```
+
+The `--directory, -d` switch sets the path to the directory in which the output resides. An output can be either a kompiled K definition or a document which depends on the type of backend. The default is the directory containing the main definition file.
+
+The `--def-module, -m` switch sets the name of module containing the definition to prove under. You can find the `VERIFICATION` module for this test in `distinct-spec.k`.
 
 ## Running with other definitions/proofs
 
