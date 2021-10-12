@@ -71,7 +71,14 @@ Alternatively, you can run `kore-repl` directly:
 $ /path/to/kore-repl path/to/vdefinition.kore --module VERIFICATION --prove /path/to/spec.kore --spec-module SPEC-NAME
 ```
 
-Note you will have to manually compile to `kore` to obtain `vdefinition.kore` and `spec.kore` if you chose to run `kore-repl` yourself.
+You will have to manually compile to `kore` to obtain `vdefinition.kore` and `spec.kore` if you chose to run `kore-repl` yourself. Continuing the example above in `kore/test/all-path/00-basic/00-no-rules`, first we run `kompile` then we run `kprove` with the `--dry-run` switch. This will print out the `kore-repl` command we can call to enter the repl. Additionally `kprove` will create a `.kprove-...` directory containing `spec.kore` and `vdefinition.kore`. Note that `kprove` will not run the Haskell backend when using the `--dry-run` switch.
+```bash
+$ kompile --backend haskell -d . path.k
+$ kprove --dry-run --haskell-backend-command kore-repl -d . -m VERIFICATION distinct-spec.k
+kore-repl path/to/all-path/00-basic/00-no-rules/./.kprove-.../vdefinition.kore --module VERIFICATION --prove path/to/all-path/00-basic/00-no-rules/./.kprove-.../spec.kore --spec-module DISTINCT-SPEC --output path/to/all-path/00-basic/00-no-rules/./.kprove-.../result.kore
+```
+
+If you want to run the Haskell backend while also saving the `.kore-...` directory created by `kprove` then remove `--dry-run` and instead use the `--save-temps` switch.
 
 ## Commands in the Kore REPL
 Within the REPL, run `help` to see a list of available REPL commands, modifiers, explanations, and log-entry types. When finished, run `exit` to quit the REPL.
