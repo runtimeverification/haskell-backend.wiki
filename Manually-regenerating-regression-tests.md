@@ -13,7 +13,7 @@ This is usually done automatically: there is a weekly update job which runs duri
 
 There are scenarios where this update needs to be done manually: this most likely means the frontend has undergone a breaking change and we need to stop supporting the old frontend in the backend, but the frontend requires being built with a modified `src/main/kore/prelude.kore`, which lives in the backend's repository.
 
-An example would be: the encoding of equations has changed, meaning that the frontend generates the kore for equations differently. The backend should support this new encoding, and remove support for the old one. The `prelude.kore` file contains equations which need to be manually rewritten in the new encoding.
+An example would be: the encoding of equations has changed, meaning that the frontend generates the kore for equations differently. The backend should support this new encoding, and remove support for the old one. The `prelude.kore` file contains equations which need to be manually rewritten in the new encoding. See [PR 2890](https://github.com/kframework/kore/pull/2890) which removes the support for the old equation encoding.
 
 ### Steps for regenerating the regression tests with a custom-built frontend:
 1. Change `prelude.kore` accordingly, commit and push to a branch
