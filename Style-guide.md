@@ -33,6 +33,8 @@ id x = x
 **Do not separate import declarations into groups.** <br/>
 Rationale: Grouping import declarations interferes with tools that manage them automatically.
 
+**Prefer postpositive qualified syntax**: `import Module qualified as M`.
+
 **Prefer qualified imports for terms**, except between closely related modules.
 
 **Prefer unqualified imports for types**, except to disambiguate between similar names.
