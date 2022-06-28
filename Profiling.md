@@ -1,3 +1,5 @@
+The guide below details two ways of profiling the time performance of the Haskell backend. The main difference between **Kore profiling** and **Haskell profiling** is that **Kore profiling** does not require the binaries to be recompiled with profiling turned on. As a result, this profile only contains events specifically annotated/captured via [`traceProf`](https://github.com/runtimeverification/haskell-backend/blob/6f1041006305e3be7f456f36e2b60a3aa5bf7c76/kore/src/Prof.hs#L40-L45). **Haskell profiling**, on the other hand requires compiling the Haskell backend with profiling enabled. With profiling enabled, the generated eventlog will contain much more low-level traces linked to Haskell functions.
+
 # Kore profiling
 
 Kore profiling produces a report of time spent in various stages of execution at the Kore level.
@@ -41,10 +43,7 @@ if there are no deep recursive function calls.
 
 # Haskell profiling
 
-Before anything else, make sure that you use `ghcup` to install GHC 8.10.x.
-
-Haskell profiling produces a report of time and allocation in Haskell functions.
-There is a performance penalty; expect the profiled program to run 3x longer.
+Haskell profiling produces a report of time and allocation in Haskell functions and unlike Kore profiling requires compiling the binaries with profiling enabled. This incurs a performance penalty; expect the profiled program to run 3x longer.
 The report is very detailed, but sometimes it is _too_ detailed to be useful.
 No extra tools are required to get some basic performance reports but for more extensive profiling tasks, we recommend the use of speedscope, which we detail below:
 
